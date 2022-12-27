@@ -9,3 +9,9 @@ export type QuestionWrapper = {
     title: string
     questions: QuestionType[]
 }
+
+export type Answer = {
+    question: QuestionType
+    userAnswer: number[]
+    valid: boolean
+}

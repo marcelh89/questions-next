@@ -29,9 +29,13 @@
 .questions {
     display: flex;
     flex:1;
+    flex-direction: column;
     align-items: center;
     margin-bottom: 180px;
 }
 
+.solution {
+    background-color: green;
+}
 
 
