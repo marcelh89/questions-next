@@ -23,11 +23,7 @@
 }
 
 .pagination li:hover {
-    background-color: #333333;
-}
-
-.pagination > li.selected {
-    background-color: #999999;
+    border: thin solid #999999;
 }
 
 .questions {
