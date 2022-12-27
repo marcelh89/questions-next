@@ -1,8 +1,15 @@
+import type {QuestionType} from "../../types/Questions";
+
+export type QuestionProps = {
+    question: QuestionType
+}
 
 
-export default function Question({question, possibleAnswers, correctAnswerIndices }) {
+export default function Question(props: QuestionProps) {
 
-    const getComponent = (correctAnswerIndices, possibleAnswer, id) => {
+    const {id, title, possibleAnswers, correctAnswerIndices} = props.question;
+
+    const getComponent = (id, title, possibleAnswer) => {
         if(correctAnswerIndices.length === 1){
             return (
                 <>
@@ -23,9 +30,9 @@ export default function Question({question, possibleAnswers, correctAnswerIndice
 
     return (
         <div>
-            <h2>{question}</h2>
+            <h2>{title}</h2>
             <ul>
-                {possibleAnswers.map(possibleAnswer => <li>{getComponent(correctAnswerIndices, possibleAnswer)}</li>)}
+                {possibleAnswers.map(possibleAnswer => <li>{getComponent(id, title, possibleAnswer)}</li>)}
             </ul>
         </div>
     )

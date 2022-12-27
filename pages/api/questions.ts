@@ -62,7 +62,7 @@ export default function handler(
     const questions = [
         {
             id: 1,
-            question: "Which two conventions of the Heroku platform reflect the Twelve-Factor methodology’s recommendation to \"execute the app as one or more stateless processes?\" (Choose two.)",
+            title: "Which two conventions of the Heroku platform reflect the Twelve-Factor methodology’s recommendation to \"execute the app as one or more stateless processes?\" (Choose two.)",
             possibleAnswers: [
                 "Log messages from each of an app’s dynos are kept separate from each other.",
                 "Heroku apps define process types in a Procfile.",
@@ -73,7 +73,7 @@ export default function handler(
         },
         {
             id: 2,
-            question: "A client’s Heroku web application displays data that is fetched from a back-end file storage system. The client now wants this data to be viewable, but not editable, from their Salesforce org.\n" +
+            title: "A client’s Heroku web application displays data that is fetched from a back-end file storage system. The client now wants this data to be viewable, but not editable, from their Salesforce org.\n" +
                 "Which recommendation should an Architect make in this scenario?",
             possibleAnswers: [
                 "Replicate the files to tables in a Heroku Postgres database, and use Heroku Connect to synchronize the tables to the Salesforce org.",
@@ -90,7 +90,7 @@ export default function handler(
         questions
     }
 
-    console.log("questions", questionPack)
+    //console.log("questions", questionPack)
     res.status(200).json(questionPack)
 
 }

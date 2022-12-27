@@ -20,7 +20,7 @@ export default function Questions() {
         <>
             <h1>{data.title}</h1>
             <ul>
-                {data.questions.map((question: QuestionType) => <Question key={question.id} {...question} />)}
+                {data.questions.map((question: QuestionType) => <Question key={`question-${question.id}`} question={question} />)}
             </ul>
         </>
     )

@@ -1,6 +1,6 @@
 export type QuestionType = {
     id: number
-    question: string
+    title: string
     possibleAnswers: string[]
     correctAnswerIndices: number[]
 }
