@@ -1,5 +1,4 @@
 import {HTMLAttributes, useState} from "react";
-import CSS from 'csstype';
 
 import type {FC} from "react"
 import Questions from "./questions";
