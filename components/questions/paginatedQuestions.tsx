@@ -46,7 +46,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                 breakLabel="..."
                 nextLabel="next >"
                 onPageChange={handlePageClick}
-                pageRangeDisplayed={10}
+                pageRangeDisplayed={5}
                 pageCount={pageCount}
                 previousLabel="< previous"
             />
