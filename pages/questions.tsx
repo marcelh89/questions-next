@@ -1,12 +1,16 @@
-import useSWR from 'swr'
-import {useState} from "react";
 import Head from "next/head";
-import styles from "../styles/Home.module.css";
-import Image from "next/image";
-import Questions from "../components/questions/questions";
+import useSWR from "swr";
+import PaginatedQuestions from "../components/questions/paginatedQuestions";
+import styles from '../styles/Questions.module.css'
+
+const fetcher = (url: string) => fetch(url).then((res) => res.json());
 
 export default function QuestionsPage() {
 
+    const {data, error, isLoading} = useSWR('/api/questions', fetcher)
+
+    if (error) return error
+    if (isLoading) return <div>Loading...</div>
 
     return (
         <>
@@ -17,9 +21,7 @@ export default function QuestionsPage() {
                 <link rel="icon" href="/favicon.ico" />
             </Head>
             <main className={styles.main}>
-                {/*<div className={styles.description}>*/}
-                   <Questions />
-                {/*</div>*/}
+                <PaginatedQuestions className={styles.pagination} itemsPerPage={1} data={data}/>
             </main>
         </>
     )
