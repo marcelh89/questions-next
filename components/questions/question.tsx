@@ -21,7 +21,7 @@ export default function Question(props: QuestionProps) {
         else if (correctAnswers.length > 1){
             return (
                 <>
-                    <input type="radio"></input>
+                    <input type="radio" name="radiogroup"></input>
                     <label htmlFor="html">{possibleAnswer}</label>
                 </>
             )

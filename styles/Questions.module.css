@@ -26,14 +26,8 @@
     background-color: #333333;
 }
 
-.selected {
+.pagination > li.selected {
     background-color: #999999;
-}
-
-.active {
-    border: solid 1px #808e9b;
-    border-radius: 40px;
-    color: #808e9b;
 }
 
 .questions {
