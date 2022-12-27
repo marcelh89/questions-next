@@ -1,9 +1,8 @@
 .main {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
     align-items: center;
-    padding: 6rem;
+    padding: 3rem;
     min-height: 100vh;
 }
 
@@ -20,15 +19,15 @@
 }
 
 .pagination li a {
-    padding: 20px 20px 20px 20px;
+    padding: 15px 15px 15px 15px;
 }
 
 .pagination li:hover {
-    background-color: darkgray;
+    background-color: #333333;
 }
 
-.pagination > selected {
-    background-color: darkgray;
+.selected {
+    background-color: #999999;
 }
 
 .active {
@@ -36,4 +35,13 @@
     border-radius: 40px;
     color: #808e9b;
 }
+
+.questions {
+    display: flex;
+    flex:1;
+    align-items: center;
+    margin-bottom: 180px;
+}
+
+
 

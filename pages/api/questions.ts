@@ -65,7 +65,7 @@ export default function handler(
                 "A Heroku app’s config vars are deleted on deploys and app restarts.",
                 "Dynos have an ephemeral filesystem."
             ],
-            correctAnswerIndices: [2,3]
+            correctAnswers: [2,3]
         },
         {
             id: 2,
@@ -77,7 +77,40 @@ export default function handler(
                 "Replicate the files to tables in a Heroku Postgres database, and use Heroku External Objects to expose the tables to the Salesforce org.",
                 "Replicate the files to the application’s local filesystem, and use worker dynos to periodically sync them to the Salesforce org."
             ],
-            correctAnswerIndices: [3]
+            correctAnswers: [3]
+        },
+        {
+            id: 3,
+            title: "When creating a Private Space, what is a valid reason to specify a region other than the default region?",
+            possibleAnswers: [
+                "Private Spaces restrict inbound traffic to the current region.",
+                "Heroku pricing varies by region.",
+                "Running an application closer to its intended users can reduce latency.",
+                "Available compute resources vary by region."
+            ],
+            correctAnswers: [3]
+        },
+        {
+            id: 4,
+            title: "A customer’s IT department will not allow VPN access through their on-premise gateway. Users need to be able to access trusted Heroku applications only when they are in the office. These applications are deployed to a Heroku Private Space. Which two Private Spaces features should an Architect recommend to enable on-premise users to gain the access they need? (Choose two.)",
+            possibleAnswers: [
+                "Stable outbound IP addresses",
+                "VPC peering",
+                "Internal routing",
+                "Trusted IP ranges"
+            ],
+            correctAnswers: [1,4]
+        },
+        {
+            id: 5,
+            title: "Universal Containers (UC) is opening offices in Japan and Germany. This will allow them to serve new customers in Asia and in Europe. UC is concerned about application latency for their new customers, especially because the app serves large amounts of dynamic content. Which Heroku Enterprise feature should an Architect recommend to alleviate this concern?",
+            possibleAnswers: [
+                "Create Salesforce orgs in each region and use Heroku Connect to link them.",
+                "Deploy instances of their applications into Private Spaces in Tokyo and Frankfurt.",
+                "Deploy a globally-distributed CDN in front of the application.",
+                "Create a Heroku Pipeline to mirror the app and its data in each region."
+            ],
+            correctAnswers: [2]
         },
     ]
 

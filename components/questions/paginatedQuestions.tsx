@@ -1,8 +1,11 @@
-import {useState} from "react";
-import type {FC, HTMLAttributes} from "react"
+import {HTMLAttributes, useState} from "react";
+import CSS from 'csstype';
+
+import type {FC} from "react"
 import Questions from "./questions";
 import ReactPaginate from "react-paginate";
 import {QuestionWrapper} from "../../types/Questions";
+import styles from '../../styles/Questions.module.css'
 
 
 type PaginatedQuestionsProps = {
@@ -40,15 +43,15 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
         <>
             <h1>{data.title}</h1>
             <ReactPaginate
-                className={className}
+                className={styles.pagination}
                 breakLabel="..."
                 nextLabel="next >"
                 onPageChange={handlePageClick}
-                pageRangeDisplayed={5}
+                pageRangeDisplayed={10}
                 pageCount={pageCount}
                 previousLabel="< previous"
             />
-            <Questions questions={currentQuestions}/>
+            <Questions className={styles.questions} questions={currentQuestions}/>
 
         </>
     );

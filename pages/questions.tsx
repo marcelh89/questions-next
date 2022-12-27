@@ -21,7 +21,7 @@ export default function QuestionsPage() {
                 <link rel="icon" href="/favicon.ico" />
             </Head>
             <main className={styles.main}>
-                <PaginatedQuestions className={styles.pagination} itemsPerPage={1} data={data}/>
+                <PaginatedQuestions itemsPerPage={1} data={data}/>
             </main>
         </>
     )

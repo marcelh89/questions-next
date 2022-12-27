@@ -7,10 +7,10 @@ export type QuestionProps = {
 
 export default function Question(props: QuestionProps) {
 
-    const {id, title, possibleAnswers, correctAnswerIndices} = props.question;
+    const {id, title, possibleAnswers, correctAnswers} = props.question;
 
     const getComponent = (id:  number, title: string, possibleAnswer: string) => {
-        if(correctAnswerIndices.length === 1){
+        if(correctAnswers.length === 1){
             return (
                 <>
                     <input type="checkbox"></input>
@@ -18,7 +18,7 @@ export default function Question(props: QuestionProps) {
                 </>
             )
         }
-        else if (correctAnswerIndices.length > 1){
+        else if (correctAnswers.length > 1){
             return (
                 <>
                     <input type="radio"></input>
