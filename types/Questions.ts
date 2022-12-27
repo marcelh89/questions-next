@@ -4,3 +4,8 @@ export type QuestionType = {
     possibleAnswers: string[]
     correctAnswerIndices: number[]
 }
+
+export type QuestionWrapper = {
+    title: string
+    questions: QuestionType[]
+}

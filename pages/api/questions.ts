@@ -1,10 +1,6 @@
 // Next.js API route support: https://nextjs.org/docs/api-routes/introduction
 import type {NextApiRequest, NextApiResponse} from 'next'
-import fs from "fs";
-
-type Data = {
-    name: string
-}
+import {QuestionType, QuestionWrapper} from "../../types/Questions";
 
 // function readQuestionsFromFile(file) {
 //
@@ -57,9 +53,9 @@ type Data = {
 
 export default function handler(
     req: NextApiRequest,
-    res: NextApiResponse<Data>
+    res: NextApiResponse<QuestionWrapper>
 ) {
-    const questions = [
+    const questions: QuestionType[] = [
         {
             id: 1,
             title: "Which two conventions of the Heroku platform reflect the Twelve-Factor methodology’s recommendation to \"execute the app as one or more stateless processes?\" (Choose two.)",
@@ -85,7 +81,7 @@ export default function handler(
         },
     ]
 
-    const questionPack = {
+    const questionPack: QuestionWrapper = {
         title: "Heroku Developer Accredited Professional",
         questions
     }

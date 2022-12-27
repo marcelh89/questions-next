@@ -9,11 +9,11 @@ export default function Question(props: QuestionProps) {
 
     const {id, title, possibleAnswers, correctAnswerIndices} = props.question;
 
-    const getComponent = (id, title, possibleAnswer) => {
+    const getComponent = (id:  number, title: string, possibleAnswer: string) => {
         if(correctAnswerIndices.length === 1){
             return (
                 <>
-                    <input type="checkbox" id={id} name={id}></input>
+                    <input type="checkbox"></input>
                     <label htmlFor="html">{possibleAnswer}</label>
                 </>
             )
@@ -21,7 +21,7 @@ export default function Question(props: QuestionProps) {
         else if (correctAnswerIndices.length > 1){
             return (
                 <>
-                    <input type="radio" id={id} name={id}></input>
+                    <input type="radio"></input>
                     <label htmlFor="html">{possibleAnswer}</label>
                 </>
             )
@@ -32,7 +32,7 @@ export default function Question(props: QuestionProps) {
         <div>
             <h2>{title}</h2>
             <ul>
-                {possibleAnswers.map(possibleAnswer => <li>{getComponent(id, title, possibleAnswer)}</li>)}
+                {possibleAnswers.map((possibleAnswer, idx) => <li key={`possibleAnswer-${id}-${idx}`}>{getComponent(id, title, possibleAnswer)}</li>)}
             </ul>
         </div>
     )
