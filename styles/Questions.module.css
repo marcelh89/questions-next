@@ -47,7 +47,7 @@
     margin-bottom: 20px
 }
 
-@media screen and (min-width:300px) {
+@media screen and (min-width:100px) {
     /* Noch größer, noch mehr Regeln */
     .pagination li a {
         padding: 15px 15px 0px 15px;

@@ -127,6 +127,14 @@ hr {
 /**
  * media queries for different screen sizes
  */
+@media screen and (min-width:100px) {
+  /* Bei jedem größeren Monitor kommen neue Regeln hinzu */
+  body {
+    font-size: 0.6em;
+  }
+}
+
+
 @media screen and (min-width:300px) {
   /* Bei jedem größeren Monitor kommen neue Regeln hinzu */
   body {
