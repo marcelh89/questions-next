@@ -3,6 +3,7 @@ import type {NextApiRequest, NextApiResponse} from 'next'
 import {QuestionType, QuestionWrapper} from "../../types/Questions";
 import * as fs from "fs";
 import path from "path";
+const {EOL} = require('os');
 
 function readQuestionsFromFile(file: string): QuestionWrapper {
 
@@ -10,10 +11,10 @@ function readQuestionsFromFile(file: string): QuestionWrapper {
 
     try {
         const data = fs.readFileSync(file, 'utf8');
-        const [title, content] = data.split("===\n")
+        const [title, content] = data.split("==="+EOL)
 
-        questions = content.split("---------------------\n").map((questionData, id) => {
-            const [title, answerCount, ...rest] = questionData.split("\n")
+        questions = content.split("---------------------"+EOL).map((questionData, id) => {
+            const [title, answerCount, ...rest] = questionData.split(EOL)
 
             return {
                 id,
@@ -42,6 +43,7 @@ export default function handler(
     res: NextApiResponse<QuestionWrapper>
 ) {
     const questionsPath = path.join(process.cwd(), 'pages/api/questions.txt');
+    console.log("questionsPath", questionsPath)
     const questionPack: QuestionWrapper = readQuestionsFromFile(questionsPath)
     res.status(200).json(questionPack)
 }
