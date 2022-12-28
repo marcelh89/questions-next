@@ -1,4 +1,4 @@
-Heroku Developer Accredited Professional
+Heroku Architect
 ===
 Which two conventions of the Heroku platform reflect the Twelve-Factor methodology’s recommendation to "execute the app as one or more stateless processes?" (Choose two.)
 4
