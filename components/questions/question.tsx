@@ -3,6 +3,8 @@ import {useAtom} from "jotai";
 import {answersAtom} from "../../store/questions";
 import {ChangeEvent, useState} from "react";
 import styles from '../../styles/Questions.module.css'
+import {string} from "prop-types";
+import {StoredAnswer} from "../../types/Questions";
 
 
 export type QuestionProps = {
@@ -93,10 +95,10 @@ export default function Question(props: QuestionProps) {
     const correctnessInPercent = () => {
 
         let correctness = 0
-
-        let storedAnswers = window.localStorage.getItem(LS_KEY)
-        if (storedAnswers) {
-            storedAnswers = JSON.parse(storedAnswers);
+        const storedAnswersFromLS = window.localStorage.getItem(LS_KEY)
+        let storedAnswers: StoredAnswer[]
+        if (storedAnswersFromLS) {
+            storedAnswers = JSON.parse(storedAnswersFromLS);
             if (storedAnswers) {
                 const storedAnswer = storedAnswers.find(answer => answer?.id === questionId)
                 if (storedAnswer) {
@@ -115,14 +117,15 @@ export default function Question(props: QuestionProps) {
 
     const writeToLocalStorage = () => {
 
-        let storedAnswers = window.localStorage.getItem(LS_KEY)
-        if (!storedAnswers) {
+        const storedAnswersFromLS = window.localStorage.getItem(LS_KEY)
+        let storedAnswers: StoredAnswer[]
+        if (!storedAnswersFromLS) {
             window.localStorage.setItem(LS_KEY, JSON.stringify([{
                 id: props.question.id,
                 answers: [Boolean(answer?.valid)]
             }]))
         } else {
-            storedAnswers = JSON.parse(storedAnswers);
+            storedAnswers = JSON.parse(storedAnswersFromLS);
             if (storedAnswers?.length) {
                 let storedAnswer = storedAnswers.find(answer => answer?.id === questionId)
                 if (storedAnswer) {
@@ -130,9 +133,6 @@ export default function Question(props: QuestionProps) {
                     if (storedAnswer.answers.length > 3) {
                         storedAnswer.answers = storedAnswer.answers.slice(storedAnswer.answers.length - 3, storedAnswer.answers.length)
                     }
-                    //storedAnswers = storedAnswers.filter(answer = answer.id === questionId)
-                    //storedAnswers.push(storedAnswer)
-
                 } else {
                     storedAnswers.push({id: props.question.id, answers: [Boolean(answer?.valid)]})
                 }

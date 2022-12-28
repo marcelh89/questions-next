@@ -15,3 +15,10 @@ export type Answer = {
     userAnswer: number[]
     valid: boolean
 }
+
+// localstorage
+
+export type StoredAnswer = {
+    id: number
+    answers: Boolean[]
+}
