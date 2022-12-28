@@ -5,7 +5,6 @@
   /*  'Roboto Mono', 'Oxygen Mono', 'Ubuntu Monospace', 'Source Code Pro',*/
   /*  'Fira Mono', 'Droid Sans Mono', 'Courier New', monospace;*/
   font-family: OpenSans, sans-serif;
-  font-size: 1.5em;
 
   --foreground-rgb: 0, 0, 0;
   --background-start-rgb: 214, 219, 220;
@@ -108,12 +107,15 @@ a {
 }
 
 li {
-  padding-bottom: 10px;
   list-style: none;
 }
 
 li label {
   padding-left: 10px;
+}
+
+hr {
+  width: 100%;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -122,6 +124,30 @@ li label {
   }
 }
 
+/**
+ * media queries for different screen sizes
+ */
+@media screen and (min-width:300px) {
+  /* Bei jedem größeren Monitor kommen neue Regeln hinzu */
+  body {
+    font-size: 0.9em;
+  }
+}
+
+@media screen and (min-width:720px) {
+  /* Noch größer, noch mehr Regeln */
+  body { font-size: 1.0em; }
+}
+
+@media screen and (min-width:1024px) {
+  /* Noch größer, noch mehr Regeln */
+  body {
+    font-size: 1.2em;
+  }
+
+}
+
+
 
 /*
 TODO should belong to Questions.module.css but not working currently due to global class scope
@@ -129,7 +155,7 @@ TODO should belong to Questions.module.css but not working currently due to glob
 
 button {
   font-family: OpenSans, sans-serif;
-  font-size: 1.3em;
+  font-size: 1.2em;
 }
 
 .selected {

@@ -2,8 +2,13 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 3rem;
+    padding: 2rem;
     min-height: 100vh;
+
+}
+
+.main > h1 {
+    text-align: center;
 }
 
 .pagination {
@@ -12,15 +17,14 @@
     justifyContent: 'center';
     boxSizing: 'border-box';
     height: 100%;
+    margin: 5px
 }
 
 .pagination li {
     display:flex;
 }
 
-.pagination li a {
-    padding: 15px 15px 15px 15px;
-}
+
 
 .pagination li:hover {
     border: thin solid #999999;
@@ -31,8 +35,42 @@
     flex:1;
     flex-direction: column;
     align-items: center;
-    margin-bottom: 180px;
+    padding: 0
 }
+
+.questions ul, .questions li {
+    padding-bottom: 10px;
+    padding-left: 0px;
+}
+
+.questions div {
+    margin-bottom: 20px
+}
+
+@media screen and (min-width:300px) {
+    /* Noch größer, noch mehr Regeln */
+    .pagination li a {
+        padding: 15px 15px 0px 15px;
+    }
+}
+
+@media screen and (min-width:600px) {
+    /* Noch größer, noch mehr Regeln */
+    .pagination li a {
+        padding: 15px 15px 15px 15px;
+    }
+}
+
+@media screen and (min-width:1440px) {
+    /* Noch größer, noch mehr Regeln */
+    .questions {
+        margin-bottom: 180px;
+    }
+
+}
+
+
+
 
 .solution {
     background-color: green;

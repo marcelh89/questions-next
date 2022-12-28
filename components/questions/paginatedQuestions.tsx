@@ -41,6 +41,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
     return (
         <>
             <h1>{data.title}</h1>
+            <hr />
             <ReactPaginate
                 className={styles.pagination}
                 breakLabel="..."
@@ -50,6 +51,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                 pageCount={pageCount}
                 previousLabel="< previous"
             />
+            <hr />
             <Questions className={styles.questions} questions={currentQuestions}/>
 
         </>
