@@ -9,6 +9,7 @@ export type QuestionProps = {
     question: QuestionType
 }
 
+const LS_KEY = "correctness"
 
 export default function Question(props: QuestionProps) {
 
@@ -88,6 +89,65 @@ export default function Question(props: QuestionProps) {
         }
     }
 
+    // TODO get from local storage
+    const correctnessInPercent = () => {
+
+        let correctness = 0
+
+        let storedAnswers = window.localStorage.getItem(LS_KEY)
+        if (storedAnswers) {
+            storedAnswers = JSON.parse(storedAnswers);
+            if (storedAnswers) {
+                const storedAnswer = storedAnswers.find(answer => answer?.id === questionId)
+                if (storedAnswer) {
+                    const correctAnswers = storedAnswer.answers.filter((value) => {
+                        return value === true;
+                    }).length
+                    correctness = Math.round(correctAnswers / storedAnswer.answers.length * 100)
+                }
+
+            }
+
+        }
+
+        return correctness
+    };
+
+    const writeToLocalStorage = () => {
+
+        let storedAnswers = window.localStorage.getItem(LS_KEY)
+        if (!storedAnswers) {
+            window.localStorage.setItem(LS_KEY, JSON.stringify([{
+                id: props.question.id,
+                answers: [Boolean(answer?.valid)]
+            }]))
+        } else {
+            storedAnswers = JSON.parse(storedAnswers);
+            if (storedAnswers?.length) {
+                let storedAnswer = storedAnswers.find(answer => answer?.id === questionId)
+                if (storedAnswer) {
+                    storedAnswer.answers = [...storedAnswer.answers, ...[Boolean(answer?.valid)]]
+                    if (storedAnswer.answers.length > 3) {
+                        storedAnswer.answers = storedAnswer.answers.slice(storedAnswer.answers.length - 3, storedAnswer.answers.length)
+                    }
+                    //storedAnswers = storedAnswers.filter(answer = answer.id === questionId)
+                    //storedAnswers.push(storedAnswer)
+
+                } else {
+                    storedAnswers.push({id: props.question.id, answers: [Boolean(answer?.valid)]})
+                }
+
+                window.localStorage.setItem(LS_KEY, JSON.stringify(storedAnswers))
+            }
+        }
+    }
+
+    const checkCorrectness = () => {
+        const correctness: number = correctnessInPercent()
+        if (correctness === 0) return `${correctness}% correct may the force be with you`
+        return correctness < 100 ? `${correctness}% correct - give it a 2nd try` : `${correctness}% correct - skip that`
+    }
+
     return (
         <>
             <div>
@@ -95,14 +155,19 @@ export default function Question(props: QuestionProps) {
                 <ul>
                     {possibleAnswers.map((possibleAnswer, idx) => (
                         <li
-                            className={solutionShown && correctAnswers.includes(idx) ? styles.solution: ''}
+                            className={solutionShown && correctAnswers.includes(idx) ? styles.solution : ''}
                             key={`possibleAnswer-${questionId}-${idx}`}>{getComponent(idx, title, possibleAnswer)}
                         </li>
                     ))}
                 </ul>
             </div>
-            <div>
-                <button onClick={() => setSolutionShown(!solutionShown)}>Toggle Solution</button>
+            <div className={styles.actions}>
+                <button onClick={() => {
+                    setSolutionShown(!solutionShown)
+                    writeToLocalStorage()
+                }}>Toggle Solution
+                </button>
+                <p>{checkCorrectness()}</p>
             </div>
         </>
     )

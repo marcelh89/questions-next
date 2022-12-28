@@ -78,4 +78,14 @@
     background-color: green;
 }
 
+.actions {
+    display: flex;
+    flex-direction: row;
+}
+
+.actions p {
+   flex:1;
+    margin-left: 10px
+}
+
 
