@@ -21,14 +21,7 @@ export default function Question(props: QuestionProps) {
 
     const answer: Answer = answers[questionId];
 
-    console.log("answers", answers)
-    console.log("answer", answer)
-
-
     const onChange = (type: string, event: ChangeEvent<HTMLInputElement>, answerId: number, possibleAnswer: string) => {
-        console.log("checkbox changed", event.target.checked)
-        console.log("checkbox changed", event, answerId, possibleAnswer)
-
         // add
         if (event.target.checked) {
 
@@ -37,8 +30,6 @@ export default function Question(props: QuestionProps) {
                 userAnswer: !answer || type === 'radio' ? [answerId] : [...answer.userAnswer, answerId],
                 valid: false
             }
-
-            console.log("newAnswer", newAnswer, newAnswer.userAnswer, newAnswer.valid)
 
             newAnswer.valid = newAnswer.userAnswer.length === correctAnswers.length && newAnswer.userAnswer.every((element) => {
                 return correctAnswers.includes(element);

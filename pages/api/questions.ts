@@ -41,11 +41,7 @@ export default function handler(
     req: NextApiRequest,
     res: NextApiResponse<QuestionWrapper>
 ) {
-
-    // TODO fix prd build - Copy Webpack Plugin into build dir
-    // console.log("dirname" + __dirname)
     const questionsPath = path.join(process.cwd(), 'pages/api/questions.txt');
     const questionPack: QuestionWrapper = readQuestionsFromFile(questionsPath)
     res.status(200).json(questionPack)
-
 }
