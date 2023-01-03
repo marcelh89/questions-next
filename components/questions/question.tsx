@@ -3,21 +3,20 @@ import {useAtom} from "jotai";
 import {answersAtom} from "../../store/questions";
 import {ChangeEvent, useState} from "react";
 import styles from '../../styles/Questions.module.css'
-import {string} from "prop-types";
 import {StoredAnswer} from "../../types/Questions";
 
 
 export type QuestionProps = {
+    title: string
     question: QuestionType
 }
-
-const LS_KEY = "correctness"
 
 export default function Question(props: QuestionProps) {
 
     const {id: questionId, title, possibleAnswers, correctAnswers} = props.question;
     const [answers, setAnswers] = useAtom(answersAtom)
     const [solutionShown, setSolutionShown] = useState(false);
+    const localStorageKey =  props.title.toLowerCase() + "correctness"
 
     const answer: Answer = answers[questionId];
 
@@ -86,7 +85,7 @@ export default function Question(props: QuestionProps) {
     const correctnessInPercent = () => {
 
         let correctness = 0
-        const storedAnswersFromLS = window.localStorage.getItem(LS_KEY)
+        const storedAnswersFromLS = window.localStorage.getItem(localStorageKey)
         let storedAnswers: StoredAnswer[]
         if (storedAnswersFromLS) {
             storedAnswers = JSON.parse(storedAnswersFromLS);
@@ -108,10 +107,10 @@ export default function Question(props: QuestionProps) {
 
     const writeToLocalStorage = () => {
 
-        const storedAnswersFromLS = window.localStorage.getItem(LS_KEY)
+        const storedAnswersFromLS = window.localStorage.getItem(localStorageKey)
         let storedAnswers: StoredAnswer[]
         if (!storedAnswersFromLS) {
-            window.localStorage.setItem(LS_KEY, JSON.stringify([{
+            window.localStorage.setItem(localStorageKey, JSON.stringify([{
                 id: props.question.id,
                 answers: [Boolean(answer?.valid)]
             }]))
@@ -128,7 +127,7 @@ export default function Question(props: QuestionProps) {
                     storedAnswers.push({id: props.question.id, answers: [Boolean(answer?.valid)]})
                 }
 
-                window.localStorage.setItem(LS_KEY, JSON.stringify(storedAnswers))
+                window.localStorage.setItem(localStorageKey, JSON.stringify(storedAnswers))
             }
         }
     }

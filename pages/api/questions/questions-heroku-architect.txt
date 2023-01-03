@@ -1,7 +1,6 @@
 Heroku Architect
 ===
 Which two conventions of the Heroku platform reflect the Twelve-Factor methodology’s recommendation to "execute the app as one or more stateless processes?" (Choose two.)
-4
 A. Log messages from each of an app’s dyno's are kept separate from each other.
 B. Heroku apps define process types in a Procfile.
 C. A Heroku app’s config vars are deleted on deploys and app restarts.
@@ -9,7 +8,6 @@ D. Dynos have an ephemeral filesystem.
 1,3
 ---------------------
 A client’s Heroku web application displays data that is fetched from a back-end file storage system. The client now wants this data to be viewable, but not editable, from their Salesforce org. Which recommendation should an Architect make in this scenario?
-4
 A. Replicate the files to tables in a Heroku Postgres database, and use Heroku Connect to synchronize the tables to the Salesforce org.
 B. Store all file URLs in a Heroku Postgres table, and use Heroku Connect to synchronize the table to the Salesforce org.
 C. Replicate the files to tables in a Heroku Postgres database, and use Heroku External Objects to expose the tables to the Salesforce org.
@@ -17,7 +15,6 @@ D. Replicate the files to the application’s local filesystem, and use worker d
 2
 ---------------------
 When creating a Private Space, what is a valid reason to specify a region other than the default region?
-4
 A. Private Spaces restrict inbound traffic to the current region.
 B. Heroku pricing varies by region.
 C. Running an application closer to its intended users can reduce latency.
@@ -25,7 +22,6 @@ D. Available compute resources vary by region.
 2
 ---------------------
 A customer’s IT department will not allow VPN access through their on-premise gateway. Users need to be able to access trusted Heroku applications only when they are in the office. These applications are deployed to a Heroku Private Space. Which two Private Spaces features should an Architect recommend to enable on-premise users to gain the access they need? (Choose two.)
-4
 A. Stable outbound IP addresses
 B. VPC peering
 C. Internal routing
@@ -33,7 +29,6 @@ D. Trusted IP ranges
 0,3
 ---------------------
 Universal Containers (UC) is opening offices in Japan and Germany. This will allow them to serve new customers in Asia and in Europe. UC is concerned about application latency for their new customers, especially because the app serves large amounts of dynamic content.
-4
 A. Create Salesforce orgs in each region and use Heroku Connect to link them.
 B. Deploy instances of their applications into Private Spaces in Tokyo and Frankfurt.
 C. Deploy a globally-distributed CDN in front of the application.
@@ -41,7 +36,6 @@ D. Create a Heroku Pipeline to mirror the app and its data in each region.
 1
 ---------------------
 Which three resources can be found in the Heroku Elements Marketplace? (Choose three.)
-5
 A. Heroku Buttons
 B. Buildpacks
 C. Heroku Stacks
@@ -50,7 +44,6 @@ E. Add-ons
 0,1,4
 ---------------------
 A client is planning to deploy an application to Heroku. The client’s IT department requires all applications to be hosted from Australia, where their main office is located. Regulators in Australia require keystroke logs of all engineers who create interactive sessions for the application. Which should an Architect recommend in this scenario?
-4
 A. Deploy the application to a Private Space in the Sydney region with Private Space Logging enabled.
 B. Deploy the application to the Common Runtime in the Sydney region.
 C. Deploy the application to a Shield Private Space in the Sydney region.
@@ -58,7 +51,6 @@ D. Deploy the application to a Private Space in the Sydney region with Internal 
 2
 ---------------------
 Which two statements describe characteristics of Private Space Logging? (Choose two.)
-4
 A. Log entries are forwarded as HTTPS POST requests.
 B. Log entries are collated and forwarded by Heroku’s Logplex router.
 C. Log entries can be forwarded to up to three logging services.
@@ -66,7 +58,6 @@ D. Log entries can be forwarded to only one logging service.
 0,3
 ---------------------
 A client wants to migrate their on-premise application to Heroku. The application maintains a local, in-memory cache for its data store to improve performance.
-4
 A. The application should declare its in-memory cache as a separate process type to preserve it across deploys.
 B. All of the application’s web dynos will share a single in-memory cache.
 C. The application should replicate its in-memory cache to a local disk to preserve it across deploys.
@@ -74,7 +65,6 @@ D. The application’s in-memory cache might be cleared at any time.
 0
 ---------------------
 Universal Containers (UC) has a Heroku application that runs in Virginia, in the U.S., that uses Apache Kafka on Heroku. They have deployed a copy of the app in Asia. Now, both apps need a messaging backbone that will support multiregion distribution. What is the least complex architecture that an Architect should recommend?
-4
 A. Deploy a multi-region version of Apache Kafka on Heroku.
 B. Use Heroku’s multi-tenant Kafka Basic plan.
 C. The app in Asia should write to the Kafka instance in Virginia.
@@ -82,7 +72,6 @@ D. Provision a second Kafka add-on in Asia. Each instance of the app should sync
 1
 ---------------------
 Universal Containers (UC) has a Heroku Postgres database attached to a Heroku app, which is running in the Common Runtime. What should an Architect recommend UC do to secure their database to only trusted locations?
-4
 A. Move the database and the app into the Private Space.
 B. Add a Trusted IP range to the Heroku Postgres configuration.
 C. Set up a VPN from the trusted locations to the app.
@@ -90,7 +79,6 @@ D. Set up a VPC in a one-off dyno when access to Heroku Postgres is needed.
 1
 ---------------------
 Universal Containers (UC) wants to allow its developers to only use certain add-ons. UC enables Add-on Controls for Enterprise Teams and adds the add-ons they wish to allow to the list. There is an existing set of add-ons attached to applications, which are NOT on the list. What happens to these add-ons?
-4
 A. They are deleted, and all data is backed up and saved.
 B. They are added to the allowed add-ons list.
 C. They are added to the exception list and not affected.
@@ -98,7 +86,6 @@ D. They are flagged for removal, and the developers are notified.
 2
 ---------------------
 Universal Containers has an application running in the Common Runtime that uses Heroku Redis. The data in Heroku Redis needs to be accessed by a third-party application. Which connection method should an Architect recommend to ensure the security of the data as it moves from Heroku Redis to the third-party application?
-4
 A. Use stunnel to secure the connection between Heroku Redis and the third-party application.
 B. Set up SSL Certificates on Heroku and the third-party application.
 C. Only allow access to Heroku Redis through an SSH connection.
@@ -106,7 +93,6 @@ D. Set up both a VPN and a VPC between Heroku and the third-party application.
 0
 ---------------------
 Which Heroku runtimes provide keystroke logging?
-4
 A. The Common Runtime, Private Spaces, and Shield Private Spaces
 B. Private Spaces and Shield Private Spaces
 C. Shield Private Spaces only
@@ -114,7 +100,6 @@ D. Keystroke logging is not available on Heroku
 2
 ---------------------
 Which two Heroku features require Heroku Enterprise Teams? (Choose two.)
-4
 A. Fire-grained app access controls
 B. Single Sign-on
 C. Paid add-on plans
@@ -122,7 +107,6 @@ D. Heroku Pipelines
 0,1
 ---------------------
 Which two Heroku features require Heroku Enterprise Teams? (Choose two.)
-4
 A. Fire-grained app access controls
 B. Single Sign-on
 C. Paid add-on plans
@@ -130,7 +114,6 @@ D. Heroku Pipelines
 0,1
 ---------------------
 A client runs an application on a background worker dyno. The application allows its users to request personalized information as a PDF. At peak usage, the app processes millions of requests at once. The resulting number of requests has caused a bottleneck that is impacting its performance. Which two solutions can an Architect recommend to resolve the bottleneck and improve performance? (Choose two.)
-4
 A. When a dyno is cycled, its replacement might run in a different region.
 B. European regions are only available for applications running in Private Spaces.
 C. Heroku Postgres backup snapshots and dataclips are always stored in the U.S.
@@ -138,7 +121,6 @@ D. There is no guarantee that a Heroku Postgres database will be created in the 
 0,2
 ---------------------
 A client’s application needs to run in a European country for data residence purposes. What is a consideration in this scenario?
-4
 A. When a dyno is cycled, its replacement might run in a different region.
 B. European regions are only available for applications running in Private Spaces.
 C. Heroku Postgres backup snapshots and dataclips are always stored in the U.S.
@@ -146,7 +128,6 @@ D. There is no guarantee that a Heroku Postgres database will be created in the 
 2
 ---------------------
 Universal Containers wants to limit the total cost of their Heroku usage while they’re getting started on the platform. To accomplish this, they are considering replacing certain add-ons with comparable open-source components, but the development team doesn’t want to lose access to certain features that the add-ons provide. Which option should an Architect recommend for reducing add-on costs without affecting feature availability?
-4
 A. Remove aliases for high-cost add-ons.
 B. Share a single instance of a compatible paid add-on across multiple applications.
 C. Remove data store add-ons from the staging and development versions of the applications.
@@ -154,7 +135,6 @@ D. Migrate add-ons to free plans.
 1
 ---------------------
 A hospital wants to build a mobile app that allows patients to check the status of submitted insurance claims, which the hospital stores in Salesforce Health Cloud. The app’s back end will run on Heroku. Which two measures should an Architect recommend to help ensure that the app is compliant with HIPAA? (Choose two.)
-4
 A. Use Heroku Shield Connect to sync claim data from Salesforce to a Heroku Postgres database.
 B. Use only Heroku Shield Postgres databases to store claim data outside of Salesforce Health Cloud.
 C. Ensure that the back-end application’s code encrypts all claim data before writing it to a Heroku Postgres database.
@@ -162,7 +142,6 @@ D. Ensure that the mobile app can only run when on the hospital’s intranet, wh
 1
 ---------------------
 A client has a web application that persists data to a local JSON file. They are migrating the application to Heroku. In order for the application to conform to the Twelve-Factor methodology, what changes should an Architect recommend?
-4
 A. The application should persist the data to a database add-on.
 B. The application should persist the data to a local SQLite database.
 C. The application should use at least 2 dynos to ensure that the JSON file is highly available.
@@ -170,7 +149,6 @@ D. The application should be stateless and therefore not persist data at all.
 0,1
 ---------------------
 Which is a characteristic of an add-on that is "available" for applications in Private Spaces but not "installable" in a Private Space?
-4
 A. The add-on always runs in the same Private Space as the provisioning application.
 B. The traffic between the provisioning app and the add-on will travel across the public Internet.
 C. The add-on will always run in the same region, but not in the same Private Space, as the provisioning application.
@@ -178,7 +156,6 @@ D. The add-on’s data will always be stored in the same Private Space as the pr
 1
 ---------------------
 A client’s Heroku application is publishing messages to an instance of Apache Kafka on Heroku. What does a second Heroku application need to do to consume those messages?
-4
 A. Subscribe to the Kafka partition(s) that the messages are being published to.
 B. Join a consumer group that also includes the publishing application.
 C. Subscribe to the Kafka topic(s) that the messages are being published to.
@@ -186,7 +163,6 @@ D. Convert the publishing application into a stream processor.
 2
 ---------------------
 A client provisions a Heroku Postgres database in the EU region. Which two services related to Heroku Postgres are located in the U.S.? (Choose two.)
-4
 A. Fork and follower databases
 B. Heroku Postgres Continuous Protection backups
 C. Snapshots created with Heroku PGBackups
@@ -194,7 +170,6 @@ D. Heroku Dataclips
 2,3
 ---------------------
 teams is developing a new application that has a lightweight Node.js front end. They will also be using a Java-based API, which combines data with Salesforce customer data. All of the data, and the API, is highly confidential. What should an Architect suggest to enforce security?
-4
 A. Deploy the apps into either Heroku runtime. Force the Java app to use a CDN, and point the Node.js app to its appname.herokuapp.com domain.
 B. Deploy all of the apps to the Common Runtime. Force the Java app to use SSI/TLS sessions, and point the Node.js app to its appname.herokuapp.com domain.
 C. Deploy all of the apps to a Heroku Private Space. Force the Java app to use SSI/TLS sessions, and point the Node.js app to its appname.herokuapp.corn domain.
@@ -202,7 +177,6 @@ D. Deploy all of the apps to a Heroku Private Space. Deploy the Java app with In
 3
 ---------------------
 A client is running an app on 20 Standard-2x dynos. They are noticing highly variable performance when the application is experiencing a heavy load. Which two suggestions should an Architect make in this scenario? (Choose two.)
-4
 A. Configure the app to use Standard-lx dynos.
 B. Configure the app to use Performance dynos.
 C. Install a performance monitoring tool.
@@ -210,14 +184,12 @@ D. Add additional Standard-2x dynos.
 1,2
 ---------------------
 Universal Containers (UC) uses Apache Kafka on Heroku to stream shipment inventory data in real time throughout the world. A Kafka topic is used to send messages with updates on the shipping container GPS coordinates as they are in transit. UC is using a Heroku Kafka basic-0 plan. The topic was provisioned with 8 partitions, 1 week of retention, and no compaction. The keys for the events are being assigned by Heroku Kafka, which means that they will be randomly distributed between the partitions. UC has a single-dyno consumer application that persists the data to their Enterprise Data Warehouse (EDW). Recently, they’ve been noticing data loss in the EDW. What should an Architect with Kafka experience recommend?
-3
 A. Enable compaction on the topic to drop older messages, which will drop older messages with the same key.
 B. Upgrade to a larger Apache Kafka for Heroku plan, which has greater data capacity.
 C. Use Heroku Redis to store message receipt information to account for "at-least" once delivery, which will guarantee that messages are never processed more than once. Scale up the consumer dynos to match the number of partitions sothat there is one process for each partition.
 2
 ---------------------
 A client’s Heroku application syncs data between a Heroku Postgres database and a Salesforce org using the Salesforce Bulk API. The client has determined the application currently uses 90% of the client’s daily Salesforce Bulk API limit. To overcome this issue, what feature, to replace the Bulk API implementation in this scenario, should an Architect recommend?
-4
 A. Custom Apex callouts
 B. Heroku Connect
 C. Salesforce SOAP API
@@ -225,7 +197,6 @@ D. Salesforce Connect
 1
 ---------------------
 A client wants to use Heroku Connect to sync data from a Heroku Postgres table to a Salesforce org. The client only needs to sync a specific subset of the rows in the table. How should this be performed?
-4
 A. Add a mapping filter to the table when setting up the sync, and select appropriate criteria from the list.
 B. Filter the data in the database, and provide an alternative table or view for use in the sync.
 C. Use the Heroku Connect Mapping Query Editor, and add filters to the query.
@@ -233,7 +204,6 @@ D. Place Sharing Rules on the records, and restrict visibility to only those row
 1
 ---------------------
 A client requires that their web application’s logs are accessible only from within the same isolated network as the application itself. Which solution should an Architect recommend in this scenario?
-4
 A. Deploy the application to a Private Space. Provide the Private Space’s stable outbound IPs to Heroku’s Logplex router to block all logs originating from the Private Space.
 B. Deploy the application to a Shield Private Space with Private Space Logging enabled. Forward logs to a destination within the Shield Private Space.
 C. Deploy the application to a Private Space. Connect the Private Space to an on-premise logging system using VPN and specify it as a log drain.
@@ -241,7 +211,6 @@ D. Deploy the application to a Private Space. Enable Internal Routing to prevent
 1
 ---------------------
 A financial reporting application, hosted on an on-premise server, uses a native library (wkhtmltopdf) to convert its HTML reports into PDFs. The app is being migrated to Heroku. What option should an Architect recommend to enable the Heroku application to use wkhtmltopdf?
-4
 A. Ensure that the Heroku app fetches the wkhtmltopdf library from cloud storage on dyno restart.
 B. Install the dependency using sudo apt installwkhtmltopdf from .profile in the project root.
 C. Continue to host wkhtmltopdf on-premise, and build a REST API so the library can be invoked from the Heroku app.
@@ -249,7 +218,6 @@ D. Use a custom buildpack to install wkhtmltopdf using apt.
 3
 ---------------------
 A customer wants to sync data between their Salesforce org and Heroku Postgres. Which two limitations should an Architect remember when recommending Heroku Connect? (Choose two.)
-4
 A. Heroku Connect can only access fields and objects that its associated Salesforce integration user can access.
 B. Heroku Connect does not support all Salesforce objects and fields.
 C. Heroku Connect does not provide an API.
@@ -257,7 +225,6 @@ D. Heroku Connect cannot sync custom objects.
 0,1
 ---------------------
 A healthcare client is creating a web portal for their customers on Heroku, which is sourced from a Salesforce instance. Some of the Salesforce data they wish to display falls under HIPAA compliance, and their auditors have determined this data must be stored encrypted-at-rest. To satisfy this requirement, they have enabled Platform Encryption on Salesforce. They are investigating Heroku Shield Private Spaces, Shield Dynos, Shield Postgres, and Shield Heroku Connect. How will Shield Heroku Connect interact with the encrypted fields in Salesforce?
-4
 A. Shield Heroku Connect will be able to access only cypher text in the fields from Salesforce. They will need to import the encryption key from Salesforce to decrypt to store in Shield Postgres.
 B. Shield Heroku Connect will be able to synchronize data from fields in Salesforce without additional customization, but any writes will need to be encrypted using the Salesforce encryption key first before being written.
 C. Shield Heroku Connect requires customization on the Salesforce side to decrypt the data before transmitting to Heroku.
@@ -265,7 +232,6 @@ D. Shield Heroku Connect will be able to synchronize data bidirectionally withou
 3
 ---------------------
 A Heroku application uses Heroku Connect to integrate with data from a Salesforce org. Since then, several fields from the Salesforce objects that were mapped using Connect have been removed. As a result, the development team will reload the mapping using Heroku Connect. What is an implication of reloading the mapping?
-4
 A. The mapped tables in Heroku Postgres will continue to store the previously synchronized data, and synchronization will restart normally.
 B. The mapped tables in Heroku Postgres will be truncated as part of the reload action. The data in removed fields will be lost, and synchronization will pause until manually restarted.
 C. The mapped tables in Heroku Postgres will continue to store the previously synchronized data, but synchronization will pause until manually restarted.
@@ -273,7 +239,6 @@ D. The mapped tables in Heroku Postgres will be truncated as part of the reload 
 3
 ---------------------
 Universal Containers has recently experienced a higher volume of traffic on their mobile app hosted on Heroku. When Universal Containers was running 4 standard-2x dynos with 1 GB RAM each, they encountered multiple H12 ("request timeout") errors. The app never consumed more than 800 MB of RAM. They then switched to performance-m dynos, with 2.5 GB RAM, and set autoscaling to a maximum of 2 dynos. However, they still encountered H12 ("request timeout") errors. What remediation should an Architect recommend to alleviate this problem?
-4
 A. Move long-running tasks to worker dynos.
 B. Add a logging add-on from the Elements marketplace.
 C. Upgrade to performance-L dynos with 14 GB RAM.
@@ -281,7 +246,6 @@ D. Replace autoscaling with a manual scaling option of 2.
 0
 ---------------------
 Universal Containers (UC) has expressed a desire to have encryption-at-rest enabled on their Heroku Postgres databases. Which three tiers would UC need to use to have that feature enabled? (Choose three.)
-5
 A. Private
 B. Standard
 C. Hobby
@@ -290,7 +254,6 @@ E. Premium
 0,1,3
 ---------------------
 At Universal Containers (UC), a developer named Yuichiro wrote a PHP application that, in production, uses a MySQL database. Yuichiro is onboarding Mary, a new UC developer, who is setting up her development environment. Yuichiro asks Mary to: 1) install the related PHP libraries manually so the application will run; 2) use MongoDB, instead of MySQL, in the development environment. According to the Twelve-Factor methodology, which changes should an Architect recommend?
-4
 A. Explicitly declare code dependencies in the application’s environment variables and use the same type of database in both development and production.
 B. Persist code dependencies in the application’s production database. Use the same type of database locally to ensure that the dependencies are accessible.
 C. Recursively determine code dependencies on application startup and maintain separate Git branches for the MongoDB- and MySQL- compatible versions of the application.
@@ -298,7 +261,6 @@ D. Explicitly declare code dependencies in the application’s source and use th
 3
 ---------------------
 A client wants to secure their web application using SSL/TLS. They do not have specific requirements regarding using a particular version of SSL/TLS. Which two Heroku features should an Architect recommend as options? (Choose two.)
-4
 A. Heroku Private Spaces
 B. Automated Certificate Management
 C. Heroku SSL
@@ -306,7 +268,6 @@ D. Heroku Shield Private Spaces
 1,2
 ---------------------
 A client wants to perform complex processing on large data sets in Salesforce. The data is confidential, but it does not have advanced compliance requirements. What Heroku Enterprise features should an Architect recommend in this scenario?
-4
 A. Shield Private Spaces and Heroku External Objects
 B. Private Spaces and Heroku Connect
 C. Private Spaces and Heroku External Objects
@@ -314,7 +275,6 @@ D. Shield Private Spaces and Heroku Shield Connect
 1
 ---------------------
 Universal Containers has a Heroku Private Space with a VPN connection to their on-premise network. They want their remote employees to be able to access their Heroku applications using a VPN connection only. Which solution should an Architect recommend?
-4
 A. Clone the Heroku applications to a second Private Space, and configure its VPN for remote employees.
 B. Enable remote employees to VPN into the company’s on-premise network.
 C. Configure a second VPN connection for the Private Space that remote employees can use.
@@ -322,7 +282,6 @@ D. Add all remote employees to an Enterprise Team, and configure it to connect t
 1
 ---------------------
 Universal Containers (UC) has configured SSO for their Heroku Enterprise Team using an identity provider (IdP). When a new employee joins the company, how should their Heroku account be created?
-4
 A. A Heroku account is created for the employee automatically the first time they log in to Heroku via SSO.
 B. The employee should create a new Heroku account with the exact email address listed in their IdP record.
 C. No account creation is required, because all SSO users in a particular Enterprise Team are associated with a single Heroku account.
@@ -330,7 +289,6 @@ D. An administrator of the Enterprise Team creates the Heroku account with the e
 0
 ---------------------
 A client wants to use Heroku Connect to sync data bidirectionally between a Salesforce org and a Heroku Postgres database. In this scenario, which two are advantages to setting a custom External Identifier field in the Heroku Connect mapping? (Choose two.)
-4
 A. External IDs simplify the mapping of polymorphic relationships in the Salesforce org.
 B. External IDs improve speed when inserting multiple related objects.
 C. External IDs prevent the creation of orphaned duplicates in Heroku Postgres.
@@ -338,7 +296,6 @@ D. External IDs are required to enable bidirectional synchronization.
 2,3
 ---------------------
 Universal Containers (UC) recently acquired another company, International Shipping. Each company has its own Salesforce org, and UC wants those orgs to remain separate for the foreseeable future. Given this scenario, which Heroku feature should an Architect recommend to provide additional value to UC following the acquisition?
-4
 A. Heroku Connect can be used to synchronize data directly between the two Salesforce orgs.
 B. Both orgs can be attached to the same Heroku application as an add-on to ensure data residency in the application’s region.
 C. Heroku External Objects can expose read-only data from both Salesforce orgs to Heroku Postgres.
@@ -346,7 +303,6 @@ D. A Heroku Postgres database can sync data from both orgs for advanced querying
 0
 ---------------------
 Universal Containers uses Heroku Connect to sync their Salesforce org’s data with Heroku Postgres. Periodically, they write a very large set of changes that needs to be fully replicated between these two systems. Which two sets of actions should an Architect propose? (Choose two.)
-4
 A. Make the changes directly in Heroku Postgres. Then allow Heroku Connect to expose them to the Salesforce org using Heroku External Objects.
 B. Use Data Loader to write the changes to the Salesforce org. Then allow Heroku Connect to sync them to Heroku Postgres.
 C. Make the changes directly in Heroku Postgres. Then allow Heroku Connect to use the Bulk API to sync them to the Salesforce org.
@@ -354,7 +310,6 @@ D. Pause Heroku Connect then make the changes directly in the Salesforce org. Th
 1,2
 ---------------------
 A healthcare services client is requesting an architecture for a set of applications: one is a marketing application, and the other two are of customer service applications that allow for customers to interact with their healthcare records. The marketing application must be able to scale up within seconds in response to traffic spikes. The client wants to be able to deploy each of these applications to the U.S. East Coast and EMEA. Which applications should be deployed into which Heroku runtime?
-4
 A. The marketing application into Private Spaces; customer service applications into Shield Private Spaces
 B. The marketing application into the Common Runtime; customer service applications into Shield Private Spaces
 C. The marketing application into the Common Runtime; customer service applications into Private Spaces
@@ -362,7 +317,6 @@ D. The marketing application into Private Spaces; customer service applications 
 0
 ---------------------
 For which two use cases should an Architect recommend using Heroku Redis? (Choose two.)
-4
 A. Providing long-term data warehousing
 B. Adding jobs to a queue
 C. Providing a data cache layer
@@ -370,7 +324,6 @@ D. Querying relational data
 1,2
 ---------------------
 Universal Containers experienced an outage with their production Heroku Postgres database due to a fault with the underlying infrastructure. The database was unavailable for an hour. The database is on the Standard-0 plan. Which two actions should an Architect recommend to mitigate such database failures and outages in the future? (Choose two.)
-4
 A. Create a follower database that uses the same plan as the leader.
 B. Migrate the database to a Premium-tier plan.
 C. Migrate the database to a larger Standard-tier plan.
@@ -378,7 +331,6 @@ D. Create a fork of the database that uses the same plan as the leader.
 0,1
 ---------------------
 A web application on Heroku wants to surface Salesforce data. All users of the web application will: 1) Authenticate using SSO with Salesforce. 2) Have user records in Salesforce. What architecture should be recommended in order to maintain the Salesforce security model already in place?
-4
 A. Use Heroku Connect to sync the Salesforce data and Salesforce security model to Heroku Postgres.
 B. Have the application query Salesforce data and the security model directly using a cached admin credential.
 C. Use Heroku Connect, with a per-user authentication model, to sync the Salesforce data to Heroku Postgres.
@@ -386,7 +338,6 @@ D. Have the application query Salesforce data directly through the Salesforce AP
 3
 ---------------------
 A client wants to create a scalable set of microservices that communicate with each other, where multiple microservices have a public REST API. Which architecture strategy allows this on Heroku?
-4
 A. Each microservice is a separate Heroku app. The microservices communicate by using Apache Kafka as a message bus.
 B. Each microservice is a separate process type in a single Heroku app. The microservices communicate by using Redis as a message bus.
 C. Each microservice is a separate private space. The microservices communicate by using DNS Service Discovery.
@@ -394,7 +345,6 @@ D. Each microservice is a separate process in a single Heroku app. The microserv
 0
 ---------------------
 Universal Containers has a Heroku app that uses several third-party add-ons. They now need to enforce data privacy and be compliant with General Data Protection Regulation (GDPR). What should an Architect advise UC regarding data residency in this scenario?
-4
 A. Heroku does not control where add-on providers store data.
 B. Heroku support can configure add-ons for specific data residency needs.
 C. Heroku guarantees the physical location of its control surface APIs.
@@ -402,7 +352,6 @@ D. Data residency for add-ons is covered under Salesforce’s GDPR compliance.
 0
 ---------------------
 An app uses a queue of worker dynos to perform complex image processing, but the worker dynos are occasionally running out of memory when performing the processing. All of their dynos are currently standard-1x dynos. What should an Architect recommend in this scenario?
-4
 A. Add additional worker dynos.
 B. Break up the image processing across multiple dynos.
 C. Move the app to a Private Space.
@@ -410,7 +359,6 @@ D. Change the type of dynos to standard-2x.
 3
 ---------------------
 A client wants to use Heroku to build a data bridge between Salesforce and Google Cloud Platform (GCP). Which combination of Heroku features should an Architect recommend to secure the connection between Heroku and GCP?
-4
 A. Heroku Shield Private Spaces and Heroku Shield Connect
 B. Heroku Private Spaces and Private Space VPN Connections
 C. Heroku Private Spaces and Private Space Peering
@@ -418,7 +366,6 @@ D. Heroku Shield Private Spaces and Internal Routing
 1
 ---------------------
 Part of a client’s design is the ability to easily share between two applications running on Heroku. What should an Architect recommend?
-4
 A. Attach a single storage add-on, such as Heroku Postgres, to both applications.
 B. Create Foreign Data Wrappers to expose the tables from one database to another.
 C. Provision Heroku Connect to sync the data into a custom object in Salesforce.
@@ -426,7 +373,6 @@ D. Provision Apache Kafka on Heroku to easily stream the data between the two ap
 0,1
 ---------------------
 A client has data in a production Heroku Postgres database, and needs to quickly get access to a subset of that data for reporting needs. Which two features does Heroku Dataclips provide to enable this? (Choose two.)
-4
 A. JSON export of query results, with CORS support
 B. CSV export of query results
 C. A simple REST API access to query results
@@ -434,7 +380,6 @@ D. Postgres dump file of query results
 0,1
 ---------------------
 Which three items are required to successfully set up Single Sign-on (SSO) services with Heroku? (Choose three.)
-5
 A. An identity provider with built-in support for Heroku
 B. A Heroku Enterprise Team
 C. An existing Heroku account for each user
@@ -443,7 +388,6 @@ E. Administrative permissions on the selected identity provider
 0,1,4
 ---------------------
 Universal Containers intends to build an app which will accept card payments. The app also needs to store, process, and transmit cardholder data. Which Heroku architecture should an Architect recommend?
-4
 A. Common Runtime with secure, isolated containers for running the app’s code.
 B. A Private Space restricted to a set of trusted IP ranges.
 C. A Shield Private Space with a Shield Postgres add-on.
@@ -451,7 +395,6 @@ D. A Private Space with Internal Routing enabled on the app.
 2
 ---------------------
 A client wants to create a secure network connection between Heroku applications running in a Private Space and an AWS VPC. Which Heroku feature should an Architect recommend to create the connection?
-4
 A. Internal Routing
 B. Private Space Peering
 C. Private Space VPN connections
@@ -459,7 +402,6 @@ D. Heroku Connect
 1
 ---------------------
 A client wants to add CPU-intensive video processing functionality to their Heroku web application. Which two strategies should an Architect recommend for implementing this functionality? (Choose two.)
-4
 A. Add a new process type for worker dynos that pull video processing jobs from a queue.
 B. Attach a video processing add-on from the Heroku Elements Marketplace to the application.
 C. Delegate video processing tasks to the app’s staging version to remove load from the production app.
@@ -467,7 +409,6 @@ D. Divide each video processing task across multiple web dynos to mitigate added
 0,1
 ---------------------
 Universal Containers needs to write their Heroku application’s logs to two destinations: an on-premise Syslog log server and a cloud analytics provider that ingests logs using an HTTPS endpoint. What should an Architect recommend in this scenario?
-4
 A. Publish all logs to Apache Kafka on Heroku, and create a separate app that consumes and distributes log messages.
 B. Write all logs to Heroku Redis as a buffer and use an add-on to send them to both destinations.
 C. Add a logging library to the application source that sends all logs directly to both destinations.
@@ -475,7 +416,6 @@ D. Write all logs to stdout, and configure a separate log drain for each destina
 3
 ---------------------
 A hospital is planning to rewrite its on-premise patient registration system. Their current system is HIPAA-compliant as well as ISO 27018-compliant. They need to maintain these same certification levels after the rewrite. Their new app also needs to sync PII (personally identifiable information) data with their Salesforce org. What Heroku Enterprise solutions should an Architect propose?
-4
 A. Build the app in a Shield Private Space, with a Shield Heroku Postgres database, and use Apache Kafka on Heroku to stream from the Salesforce org.
 B. Build the app in the Common Runtime, use a Heroku Postgres database, and use Heroku Connect to sync to Salesforce.
 C. Build the app in a Shield Private Space, with a Shield Heroku Postgres database, and use Shield Heroku Connect to sync to Salesforce.
@@ -483,7 +423,6 @@ D. Build the app in a Private Space with a Private Heroku Postgres database, and
 2
 ---------------------
 A client is creating a new API application. The app should only be accessible from other apps that they deploy to Heroku. Also, traffic between the other apps and the API should not transit the public internet. Which solution should an Architect recommend to meet these requirements?
-4
 A. Create the application in a Private Space with default options.
 B. Create the application in a Private Space and restrict the application’s set of trusted IP ranges.
 C. Create the application with Internal Routing enabled, in a Private Space.
@@ -491,7 +430,6 @@ D. Create the application in a Shield Private Space to enforce stricter requirem
 2
 ---------------------
 Universal Containers is building a new marketing website on Heroku. They want to capture user information on the site and have that data flow into Salesforce for followup. Which Heroku features should an Architect recommend to accomplish this?
-4
 A)	Heroku Private Spaces and Private Space Peering
 B)	Heroku Connect and Heroku Postgres
 C)	Heroku Dataclips and the Heroku Platform API
@@ -499,7 +437,6 @@ D)	Heroku Redis and Heroku Teams
 0
 ---------------------
 A client wants to deconstruct a monolithic application into a set of microservices. The microservices require secure, direct peer-to-peer communications. Which Heroku Enterprise features should an Architect recommend?
-4
 A) Heroku Shield Private Spaces and Heroku Shield Connect.
 B) Heroku Private Spaces and Internal Routing.
 C) Heroku Private Spaces and Private Space VPN connections.
@@ -507,7 +444,6 @@ D) Heroku Private Spaces and Apache Kafka on Heroku.
 1
 ---------------------
 A customer's Heroku Redis instance regularly reaches its storage limit. Besides upgrading to a bigger plan, what solution should an Architect recommend for this scenario?
-4
 A)	Explore a different key eviction scheme
 B)	Migrate the data to a Heroku Postgres database
 C)	Create a fork oft he primary Heroku Redis instance
@@ -515,7 +451,6 @@ D)	Failover to ephemeral filesystem fort he running dyno
 0
 ---------------------
 A client has an existing Heroku Connect integration. They would like to extend the integration to ad Attachements (which are related binary files) from a mapped Salesforce object. What advice should an Architect provide?
-4
 A)	A file storage system needs to be added to the Heroku Connect mapping to sync binary files.
 B)	An additional object mapping must be added for the Attachments table in Heroku Connect.
 C)	A column of type Binary String must be added manually to the Heroku Postgres table and amend Attachments before binary transfer can be enabled.
@@ -523,7 +458,6 @@ D)	Heroku Connect does not support binary files; therefore migration must be don
 3
 ---------------------
 Universal Containers is preparing to deploy a high-volume production web application to the Heroku Common Runtime. Which two best practices should an Architect recommend for large-scale load testing of the application? Choose 2 answers.
-4
 A)	Ensure that the application runs on Performance-tier dynos.
 B)	Disable autoscaling to prevent appplication startup overhead from skewing results.
 C)	Move the apps into a Private Space to provide an isolated test environment.
@@ -531,7 +465,6 @@ D)	Open a ticket with Heroku support for approval.
 0,3
 ---------------------
 To satisfy the requirements of an upcoming compliance audit, a client must provide a record of all interactive commands run against a production application in the last six months. Which Heroku feature should an Architect recommend to help with this use case?
-4
 A)	SSH tunneling using Heroku Exec
 B)	Dataclips
 C)	Private Space Logging
@@ -539,7 +472,6 @@ D)	Heroku Shield Keystroke Logging
 3
 ---------------------
 Universal Containers has 3 Heroku apps in its microservices and requires that logs for all of the apps be stored in the same location for analysis and alerting purposes. How would they achieve this?
-4
 A)	Send logs from each app to their own Heroku redis Store, and then combine all logs in a fourth master store.
 B)	Set up the 3 apps as producers for Apache Kafka on Heroku and save their logs to Kafka
 C)	Set up a file on the filesystem and share it with all the apps.
@@ -547,7 +479,6 @@ D)	Install a logging add-on for one app and attach it to the other two apps.
 1
 ---------------------
 Universal Containers runs an application in a Private Space in the Frankfurt region. The majority of the application's users (based in Asia) are reporting issues related to high latency. What should an Architect recommend to remediate this issue cost-effectively?
-4
 A)	Deploy the application to the Common Runtime and select Tokyo as the region. Delete the existing Private Space.
 B)	Add the Tokyo region to the existing Private Space. Update the application's configuration to move it to Tokyo region.
 C)	Create a new Private Space in the Tokyo Region, and deploy the application to the region. Delete the existing Private Space.
@@ -555,7 +486,6 @@ D)	Create an additional Private Space in the Tokyo region. Deploy an additional 
 2
 ---------------------
 What are two features of a Shield Private Space that has Private Space Logging enabled? Choose 2 answers.
-4
 A)	Applications in the shield Private Space do not forward logs to Heroku's Logplex router.
 B)	All applications in the Shield Private Space forward their logs to the same destination.
 C)	Applications in the Shield Private Space forward logs to a separate, high-compliance instance of Heroku's Logplex router.
@@ -563,7 +493,6 @@ D)	Logs must be forwarded to a destination either within the Shield Private Spac
 0,1
 ---------------------
 Universal Containers needs to integrate three separate apps: a Salesforce app, an app developed to Heroku, and a custom-built app hosted on-premise. Each app needs to send and receive data from any of the other apps. Which two integration options should an Architect recommend that can connect all three systems in a fire-and-forget pattern? Choose 2 answers.
-4
 A)	Use Heroku External Objects as a data proxy
 B)	Publish and subscribe to topics on Apache Kafka on Heroku
 C)	Publish and subscribe to Salesforce platform events
@@ -571,7 +500,6 @@ D)	Use Heroku Connect to synchronize all systems with Heroku Postgres
 1,2
 ---------------------
 Universal Containers has a Heroku app that uses Heroku Connect to sync data with their Salesforce org. The app makes frequemt updates to the same records over short period of time, and sync speeds have begun to worsen. An Architect recommends using Heroku Connect's Merged Writes algorithm to improve sync speeds. What are 2 implications of using the Merged Writes algorithm in this scenario?
-4
 A)	The Merged Writes algorithm does not support using the Salesforce Bulk API.
 B)	Relationships such as circular dependencies are known to cause issues.
 C)	The Merged Writes algorithm does not support using Salesforce SOAP API.
@@ -579,7 +507,6 @@ D)	The Merged Writes algorithm is more likely to approach Salesforce API rate li
 0,1
 ---------------------
 A client is building a collection of Heroku applications that will be audited regularly. To comply with the audit, it must be guaranteed that the applications all forward thei logs to the same, single destination. Which solution meets this requirements?
-4
 A)	Deploy all of the applications to the Common Runtime, and attach the same instance of a logging add-on to all of them.
 B)	Deploy all the applications to the Common runtime, and add the same log drain URL to all of them.
 C)	Deploy all the applications to the same Shield Private Space with Private Space Logging enabled.
@@ -587,7 +514,6 @@ D)	Deploy all the applications to the same Private Space with Logplex disabled.
 2
 ---------------------
 Universal Containers wants to set up communication between multiple public-facing Heroku web applications hosted on the Common Runtime. Which solution should an Architect recommend
-4
 A)	Configure a worker process type for each application that listens for incoming remote procedure calls.
 B)	Move the application to a Private Space, and enable Internal Routing for them.
 C)	Send requests to each application's URL using HTTP/HTTPS.
@@ -595,7 +521,6 @@ D)	Bind all of the Heroku applications to the same port.
 1
 ---------------------
 A customer needs to test a database schema migration. Which approach should an Architect recommend?
-4
 A)	Create a follower database, and run the migration and test against the follower database.
 B)	Fork the production database, and run the migration and tests against the fork.
 C)	Detach the Heroku Postgres add-on, and run the migration and tests against the database.
@@ -603,7 +528,6 @@ D)	Place the app into maintenance mode, and then perform the tests.
 1
 ---------------------
 Dataclips allows a user to choose which datastore to query. Which type of datastore is supported?
-4
 A)	Heroku Redis
 B)	Heroku Postgres
 C)	Any datastore, provided that you have the connection URL
@@ -611,7 +535,6 @@ D)	Any datastore connected via Heroku Connect
 1
 ---------------------
 According to the Twelve-Factor methodology, which best practice helps minimize the gap between development and production?
-4
 A)	Configuring application logging to write stdout.
 B)	Executing long-running tasks as background processes.
 C)	Using the same backing services in all of an application's environments.
@@ -619,7 +542,6 @@ D)	Writing processes that are fast to start up and gracefully shut down.
 2
 ---------------------
 A client has a Heroku app that uses Apache Kafka on Heroku. They want to refactor the app into 2 distinct apps that will both continue to use Kafka (because they probably don't have so much to do in their life). Based on this refactoring, what should an Architect recommend?
-4
 A)	Attach the existing Kafka add-on to both apps
 B)	Designate one app as a producer and the other as a consumer
 C)	Attach the existing Kafka add-on to one app and attach a new Kafka add-on to the other app
@@ -627,7 +549,6 @@ D)	Ensure that the apps consume mutually exclusive sets of Kafka topics
 0
 ---------------------
 Which 2 users can remove an application from a Heroku Enterprise Team?
-4
 A)	A user with the "operate" permission for the app
 B)	A user with the "manage" permission for the app
 C)	A user with the "deploy" permission for the app
@@ -635,7 +556,6 @@ D)	An administrator of the Enterprise Team
 1,3
 ---------------------
 An app has two web dynos, Dyno A and Dyno B. The app receives a request, which is routed to Dyno A. A second request is sent from the same client. Which Dyno is the request routed to?
-4
 A)	The request is definitely routed to Dyno B.
 B)	The request is routed to Dyno A if it has finished handling the first request.
 C)	The request is definitely routed to Dyno A.
@@ -643,7 +563,6 @@ D)	The request is routed randomly to Dyno A or Dyno B.
 3
 ---------------------
 Which two features of the Heroku platform require Private Spaces? Choose 2 answers.
-4
 A)	Apache Kafka on Heroku
 B)	Internal Routing
 C)	Automated Certificate Management
@@ -651,7 +570,6 @@ D)	Trusted IP ranges
 1,3
 ---------------------
 Universal Containers (UC) has an on-premise application for reporting damage to their shipments. They want to migrate the application to Heroku. The damage reporting process includes uploading one or more pictures to the application which temporarily stores them on the local system. After the report is submitted, a case is created in UC's Salesforce org for processing, amd the images are deleted from the file system. The application's configuration is read from environment variables that are specified in the system user's profile. The application writes its logs to rotating files using an open-source library. Which two recommendations should an Architect make to ensure that the application runs correctly on Heroku? Choose 2 answers.
-4
 A)	Load the application's configuration from its source code instead of using environment tables.
 B)	Use an external object storage service for temporary image uploads.
 C)	Run the application in a Private Space to enable communication with UC's Salesforce org.
@@ -659,7 +577,6 @@ D)	Write logs to stdout instead of writing them to the file system.
 1,3
 ---------------------
 A client wants to create a set of applications that all communicate with each other. Only one of the applications should be accessible from the public internet. This application will act as an API gateway and route requests to the interbak applications using HTTPS. Which architecture should an Architect recommend?
-4
 A)	Create all of the apps in the Common Runtime. Ensure that the internal apps do not define a web process type.
 B)	Create the API gateway application in the Common Runtime. Create all of the internal apps in a Private Space.
 C)	Create all of the apps in a Private Space. Configure the Private Space's trusted IP ranges to only permit requests from within the Private Space.
@@ -667,7 +584,6 @@ D)	Create all of the apps in a Private Space. Create the internal apps with Inte
 3
 ---------------------
 A healthcare client is creating a web portal for their customers on Heroku, which is sourced from a Salesforce instance. Some of the Salesforce data they wish to display falls under HIPAA compliance, and their auditors have determined the client apply encryption-at-rest. To satisfy this requirement, they have enabled Platform Encryption on Salesforce. They are investigating Heroku Shield Private Spaces, Shield Dynos, Shield Postgres, and Shield Heroku Connect. How will Shield Heroku Connect interact with the encrypted fields in Salesforce?
-4
 A)	Shield Heroku Connect requires customization on the Salesforce side to decrypt the data before transmitting to Heroku.
 B)	Shield Heroku Connect will be able to access only cipher text in the fields from Salesforce. They will need to import the encryption key from Salesforce to decrypt to store in Shield Postgres.
 C)	Shield Heroku Connect will be able to synchronize data from fields in Salesforce without additional customization, but any writes will need to be encrypted using the Salesforce encryption key first before being written.
@@ -675,7 +591,6 @@ D)	Shield Heroku Connect will be able to synchronize data bidirectionally withou
 3
 ---------------------
 A client has a production application that uses a Heroku Postgres database add-on. Now, they want to run the application in a staging environment. Which database strategy should an Architect recommend in the staging environment?
-4
 A)	The staging application should use a local SQLite database.
 B)	The production application's Heroku Postgres add-on should be attached to the staging application.
 C)	The staging application should obtain the production application's database URL using the platform API.
@@ -683,7 +598,6 @@ D)	The staging application should have its own Heroku Postgres database add-on.
 1
 ---------------------
 Which two logs and logging recommendations are prescribed by the Twelve-Factor app methodology? Choose 2 answers.
-4
 A)	Logs from all processes and backing services should be aggregated together.
 B)	Apps should not concern themselves with routing or storing logs.
 C)	Apps should only keep a limited, rolling buffer of logs available.
@@ -691,7 +605,6 @@ D)	Logs should be written to a shared file system for scalability.
 0,1
 ---------------------
 A client has a Heroku Redis instance that can be accessed over the public internet. To meet compliance requirements, the IT Security team requires that all databases must be isolated from the public internet. Which solution should be suggested by an Architect?
-4
 A)	Enclose the existing Heroku Redis instance inside a Private Space. Enable Private Space VPN.
 B)	Enclose the existing Heroku Redis instance inside a Shield Private Space. Configure the firewall to allow Redis traffic through.
 C)	Use a Heroku Private Space and a Heroku Redis instance with a Private Tier plan. Redeploy the app into the Space.
@@ -699,7 +612,6 @@ D)	Use a Heroku Redis instance with a Private Tier plan. Enable Trusted IP range
 2
 ---------------------
 A client needs to securely connect a Heroku app to a database on their on-premise network. Which two Heroku Enterprise features should an Architect consider?
-4
 A)	Heroku Private Spaces
 B)	Private Space Peering
 C)	SSL Endpoint
@@ -707,7 +619,6 @@ D)	Private Space VPN Connections
 0,3
 ---------------------
 A client is building a system that will sync data from multiple Salesforce orgs to a single Heroku Postgres database. This system also needs to push the synced data to an external data warehouse for analytics processing. Which solution meets all of the requirements in this scenario?
-4
 A)	Use Heroku Connect to synchronize data between the Salesforce orgs and the Heroku Postgres database. Use an ETL tool to push data from the Salesforce orgs to the external data warehouse.
 B)	Use Heroku Connect to synchronize data between the Salesforce orgs, the Heroku Postgres database and the external data warehouse.
 C)	Use Heroku External Objects to synchronize data between the Salesforce orgs and the Heroku Postgres database. Use an ETL tool to push data from the Salesforce orgs to the external data warehouse.
@@ -715,7 +626,6 @@ D)	Use Salesforce Connect to synchronize data between the Salesforce orgs and th
 0
 ---------------------
 Which 2 architectures are enabled by using a single Private Space and the Internal Routing feature?
-4
 A)	A microservices architecture that also uses DNS Service Discovery to facilitate communication.
 B)	Network-isolated communication between applications in the Private Space and applications in the Common Runtime
 C)	A single public-facing web app that performs network-isolated communication with multiple non-public-facing web apps.
@@ -723,7 +633,6 @@ D)	Multiple public-facing web apps with different sets of trusted inbound IP ran
 0,2
 ---------------------
 A client is building a collection of web apps that will serve short-lived marketing sites during REST. The apps must support HTTPS connections. They also need to scale up and down at unpredictable intervals. The client is not currently a Heroku Enterprise customer. Given the scenario, what should an Architect recommend?
-4
 A)	Sign up for Heroku Enterprise without deploying the apps to the same Private Space
 B)	Deploy the apps to the Common Runtime
 C)	Sign up for Heroku Enterprise and deploy each app to a different Private Space
@@ -731,7 +640,6 @@ D)	Sign up for Heroku Enterprise and deploy the apps to the same Private Space
 1
 ---------------------
 Universal Containers (UC) wants to allow its developers to use only certain add-ons. UC enables Add-on Controls for Enterprise Teams and adds the add-ons they wish to allow to the list. There is an existing set of add-ons attached to applications, which are NOT on the list. What happens to these add-ons?
-4
 A)	They are added to the allowed add-ons list.
 B)	They are added to the exception list and not affected.
 C)	They are flagged for removal, and the developers are notified.
@@ -739,7 +647,6 @@ D)	They are deleted, and all data is backed up and saved.
 1
 ---------------------
 Universal Containers has an app deployed on Heroku that is now required to handle high-volume message processing. What should an Architect recommend to fulfill this new requirement?
-4
 A)	Create a custom buildpack
 B)	Add Heroku Redis
 C)	Configure a Heroku button
@@ -747,7 +654,6 @@ D)	Provision an Apache Kafka on Heroku add-on
 3
 ---------------------
 A customer runs Production Check on an application from the Dashboard. Which two runtime issues does it check for? Choose 2 answers.
-4
 A)	Dyno redudancy: ensuring at least 2 web dynos are available
 B)	CDN: ensuring a CDN is available to the web dynos
 C)	Production-tier database: ensuring a production-tier database is being used.
@@ -755,7 +661,6 @@ D)	Worker dyno scale: ensuring at least 1 worker dyno is available.
 0,2
 ---------------------
 A client has an e-commerce application that stores credit card information. The application will run the production. Which security certification does the application need to meet?
-4
 A)	ISO 27017
 B)	SOC2 Type I
 C)	ISO 27018
@@ -763,7 +668,6 @@ D)	PCI level 1
 3
 ---------------------
 A client has data in a Heroku Postgres table. They want to generate analytics based on the table and make the results available in their Salesforce org. Their Salesforce administrator wants to minimize the amount of data that is written to Salesforce to accomplish this. Which strategy should an Architect recommend on this scenario?
-4
 A)	Use the Heroku application to generate analytics, and write the results to a separate Heroku Postgres table. Expose that table to the Salesforce org with Heroku External Objects.
 B)	Use the Heroku application to generate analytics, and write the results to the Salesforce org with the Salesforce Bulk API.
 C)	Use Heroku Connect to sync the Heroku Postgres table to the Salesforce org, and generate analytics from the Salesforce org.
@@ -771,7 +675,6 @@ D)	Use the Heroku application to generate analytics and write them to a separate
 0
 ---------------------
 Which Heroku features should an Architect recommend to create a secure connection between Heroku and Microsoft Azure?
-4
 A)	Heroku Private Spaces and Private Space VPN Connections, using Azure's built-in VPN endpoint
 B)	Heroku Private Spaces and Private Space VPN Connections, using a compatible VPN endpoint on Azure.
 C)	Heroku Shield Private Spaces and Internal Routing, using Azure's built-in VPN endpoint
@@ -779,7 +682,6 @@ D)	Heroku Private Spaces and Private Space Peering, using Azure's VPC Peering.
 1
 ---------------------
 Universal Containers (UC) uses Heroku Connect to synchronize changes to the Account object in their Salesforce org. UC's Heroku application makes a batch update that changes one million records to the Heroku Postgres database table that mirrors the Account object. Approximately, how long will these updates take to sync back to the Salesforce org?
-4
 A)	12 hours.
 B)	One million updates is too many for Heroku Connect to handle; therefore, the sync will fail.
 C)	It depends on the sync performance, which can vary from one connection to another.
@@ -787,7 +689,6 @@ D)	1 hour.
 2
 ---------------------
 A client has a requirement to deploy versions of their app to different regions around the World. Which Heroku Enterprise feature would an Architect recommend to accomplish this
-4
 A)	You can changed the region for any app in any runtime by using the Heroku CLI.
 B)	Using a Heroku Shield Space, an app can be deployed to a specific region at the time of app creation.
 C)	When creating a Heroku Private Space, you can determine the specific geographic location for the space.
@@ -795,7 +696,6 @@ D)	Using the Common Runtime, an app will automatically be deployed to multiple r
 2
 ---------------------
 A client has a Heroku Postgres database add-on attached to a production application. The client now wants to access the database from another application that they use to perform administrative tasks. What should an Architect recommend in this scenario?
-4
 A)	Copy the database's connection URL and add it to the administrative application as a config var.
 B)	Attach the database to an application that acts as a database proxy.
 C)	Create a fork of the database, and attach it to the administrative application.
@@ -803,7 +703,6 @@ D)	Attach the same Heroku Postgres add-on to the administrative application.
 3
 ---------------------
 Which is an effect of "locking" an application that belongs to a Heroku Enterprise Team?
-4
 A)	The application cannot be deployed until is unlocked.
 B)	Members of the Enterprise Team cannot be granted new permissions for the application until it's unlocked.
 C)	Members of the Enterprise Team who are not administrators have their permissions for the application revoked.
@@ -811,7 +710,6 @@ D)	New members of the Enterprise Team are granted no automatic permissions for t
 3
 ---------------------
 A client is writing a Heroku application that requires compliance with PCI DSS Level 1. To accomplish this, they deploy an application to the Shield Private Space. Which statement is true about the application?
-4
 A)	The application is definitely not compliant with PCI DSS Level 1, because Shield Private Spaces do not provide compliance with it.
 B)	The Shield Private Space guarantees that the application is compliant with PCI DSS Level 1, assuming the application uses only Shield Postgres databases.
 C)	The Shield Private Space guarantees that the application is compliant with PCI DSS Level 1.
@@ -819,7 +717,6 @@ D)	The application might still violate PCI DSS Level 1 even though it is deploye
 3
 ---------------------
 A client has 3 Heroku applications: App 1, App 2, App 3. They would like to restrict external web traffic to App 3 only. Which two Heroku features should an Architect recommend to enable this architecture?
-4
 A)	Trusted IP ranges
 B)	VPC Peering
 C)	Private Spaces
@@ -827,7 +724,6 @@ D)	Internal Routing
 2,3
 ---------------------
 Universal Containers acquires a company that runs an application on Google Cloud Platform (GCP). The GCP application needs to communicate securely with a Heroku application. The Heroku application has Internal Routing enabled and is running in a Private Space. Which two recommendations should an Architect make to satisfy this use case? Choose 2 answers.
-4
 A)	Disable Internal Routing on the Heroku app.
 B)	Establish a secure site-to-site VPN connection between the Private Space and GCP.
 C)	Ensure that the Private Space and GCP use matching CIDR ranges.
@@ -835,7 +731,6 @@ D)	Ensure that the Private Space and GCP use distinct CIDR ranges.
 1,3
 ---------------------
 Universal Export wants to build an app that serves company data. The data has no strong compliance requirements, and the app should only be reachable from trusted IP addresses. Which solution should an Architect recommend?
-4
 A)	Deploy the app in the Common Runtime with a Premium-tier Heroku Postgres database.
 B)	Deploy the app in the Common Runtime with a Standard-tier Heroku Postgres database.
 C)	Deploy the app in a Shield Private Space with a Shield-tier Heroku Postgres database.
@@ -843,7 +738,6 @@ D)	Deploy the app in a Private Space with a Private-tier Heroku Postgres databas
 3
 ---------------------
 An existing app is experiencing performance degradation because of multiple executions of multiple, expensive SQL read queries. This SQL code cannot be optimized any further and the frequency of the execution of the queries cannot be reduced. Which two options should an Architect recommend in this scenario?
-4
 A)	Hardcode the results of the query into app logic
 B)	Add a read-only Heroku Postgres follower
 C)	Restart the Heroku Postgres server to reclaim cache
@@ -851,7 +745,6 @@ D)	Create a database caching layer
 1,3
 ---------------------
 When designing a Heroku application, which two approaches observe the Twelve-Factor methodology? Choose 2 answers.
-4
 A)	The application's database configuration is stored in the application's config vars.
 B)	The application's database configuration is stored in the application's Profile.
 C)	On deployment, Heroku fetches and installs any dependencies that are missing according to the application's list of dependencies.
@@ -859,7 +752,6 @@ D)	On startup, the application's source code fetches and installs any dependenci
 0,2
 ---------------------
 Universal Containers is developing a Salesforce app that invokes a Heroku app's web service, which asynchronously generates customer invoices. The Heroku app is deployed to a Private Space. When an invoice is ready, the Heroku app sends a POST request to the Salesforce REST API. Which two options should an Architect recommend to ensure that neither the Salesforce nor the Heroku app is accessible from the public internet? Choose 2 answers.
-4
 A)	Restrict the Salesforce connected app's login IP ranges to Universal Containers' VPN
 B)	Restrict the Salesforce connected app's login IP ranges to the stable outbound IP addresses of the Private Space
 C)	Restrict the Private Space's trusted IP range to Salesforce IP addresses
@@ -875,7 +767,6 @@ D)	Manage the app's config vars.
 0,2,3
 ---------------------
 A client currently runs a Ruby script in a one-off dyno each time they deploy their Go application to Heroku. The development team wants the script to be executed before the application is deployed because it performs necessary database migrations. Which approach should an Architect recommend?
-4
 A)	Convert the Ruby release script to Go and execute it on application startup.
 B)	Modify the Go buildpack to install Ruby, and run the script from the _profile
 C)	Define different process types for the Ruby script and the Go application in the app's Profile.
@@ -883,7 +774,6 @@ D)	Use both Go and Ruby language buildpacks, and run the Ruby script with releas
 3
 ---------------------
 What are 3 examples of backing services, as described in the Twelve Factor app methodology?
-4
 A)	A background process with a long running task
 B)	A database
 C)	An email delivery service
@@ -891,7 +781,6 @@ D)	A logging tool
 1,2,3
 ---------------------
 Universal Containers (UC) has an app that allows a costumer to schedule a compute-intensive job. It allows the costumer to schedule the job on an ad-hoc basis. UC has decided to break up the app into the following services: - Website: an interface for their costumers; -Billing: generates monthly invoices based on usage metrics; - Traffic Cop: manages the job queue, job definitions and job schedule; - Job Runner; runs jobs that Traffic Cop queues up. It is responsible for self-introspection and self-scaling. UC also wants to create a data lake for analytics. What foundational technology and design should an Architect use to manage communication between these services?
-4
 A)	Apache Kafka on Heroku as a bus between all services. Create topics for billing, jobs, and website clicks. Create an additional service, which will subscribe for all topics, and dump every message into a data lake.
 B)	Heroku Connect and Salesforce. Sync all relevant data into Salesforce and allow it to flow into each service. Create custom objects for each service and allow them to post to each others' objects as needed. Push data from Salesforce into Heroku Postgres for a data lake.
 C)	Heroku Redis, create a large Redis store. Allow each service to place messages with an agreed-upon format into a single queue, backed by the Redis store. Services listen for messages addressed to them and take action on them. Redis will serve as the data lake.
@@ -899,7 +788,6 @@ D)	Apache Kafka on Heroku. Create a Kafka queue for each service. Create a centr
 0
 ---------------------
 Universal Containers has multiple Heroku applications that use the same Heroku Postgres database. One of those applications, SFDC-sync, uses Heroku Connect to sync the data between a Salesforce org and the Heroku Postgres database. If the SFDC-sync app is deleted, Heroku Connect will stop syncing data. What is another consequence of deleting the SFDC-sync app?
-4
 A)	All synced objects will be removed from the Salesforce org.
 B)	All tables synced with Heroku Connect will be removed from the Heroku Postgres database.
 C)	Existing data will remain in both locations.
@@ -907,7 +795,6 @@ D)	All tables will be removed from the Heroku Postgre database.
 1
 ---------------------
 A client wants to deconstruct a monolithic app into a collection of smaller apps which should be able to send HTTP requests to each other. The smaller apps should not be publicly accessible on the internet. Which Heroku Enterprise features should an Architect recommend to enable this architecture?
-4
 A)	Heroku Private Spaces and Internal Routing
 B)	Heroku Connect and Internal Routing
 C)	Heroku and Apache Kafka on Heroku
@@ -915,7 +802,6 @@ D)	Heroku Private Spaces and Heroku Connect
 0
 ---------------------
 A client has a data ina SAP data store. The client uses Heroku External Objects to expose Heroku Postgres tables in their Salesforce org. They want to perform custom transformations on the SAP data and then expose the transformed data in their Salesforce org. Which solution should an Architect recommend?
-4
 A)	Use Salesforce Connect to perform any necessary transformations on the SAP data and sync the transformed data to the Salesforce org.
 B)	Use an ETL tool to sync the SAP data to Heroku and then perform any necessary transformations. Ensure the transformes data is in a table that is exposed in the Salesforce org.
 C)	Perform in-place transformations on the data in SAP and then use Heroku Connect to sync the SAP data to Heroku Postgres. Ensure the transformed data is in a table that is exposed in the Salesforce org.
@@ -923,7 +809,6 @@ D)	Use Heroku Connect to sync the SAP data to Heroku Postgres and then perform a
 1
 ---------------------
 Universal Containers would like to avoid H12 ("request timeout") and H22 ("connection limit reached") errors when running an e-commerce retail site that must process millions of inbound requests during their one-day semi-annual sale. Which two solution measures should an Architect recommend to prepare for the semi-annual sale?
-4
 A)	Implement load balancing using Kafka.
 B)	Enable and load test autoscaling
 C)	Perform load test using 10% sample size
@@ -931,7 +816,6 @@ D)	Engage with Heroku Support to implement load testing
 1,3
 ---------------------
 Universal Containers (UC) has a front-end web application and a back-end service application running on Heroku. The applications are running in the Common Runtime. Now, UC wants to prevent any public access to the back-end application. Which two Heroku features should an Architect propose?
-4
 A)	Heroku Internal Routing
 B)	Apache Kafka on Heroku
 C)	Private Spaces DNS Service Discovery
@@ -939,7 +823,6 @@ D)	Private Space VPN Connections
 2,3
 ---------------------
 What does a follower of Heroku Postgres leader database provide
-4
 A)	A writable replica of the leader.
 B)	A static snapshot of the leader.
 C)	An in-memory snapshot of the leader.
@@ -947,7 +830,6 @@ D)	A read-only replica of the leader.
 3
 ---------------------
 A customer would like to analyze data stored in a single, large, high-traffic Heroku Postgres database using a reporting tool that runs long-running, expensive read queries. What reporting architecture should be recommended?
-4
 A)	Create a follower of the Heroku Postgres database. Then, connect the reporting tool to the follower.
 B)	Create a fork of the Heroku Postgres database. Then, connect the reporting tool to the fork.
 C)	Deploy pgbouncer on the Heroku Postgres database. Then, connect the reporting tool to the database.
@@ -955,7 +837,6 @@ D)	Connect a reporting tool to the Heroku Postgres database
 0
 ---------------------
 A client wants to create a Heroku web application that needs to provide a low-latency experience for its users, who are based primarily in Japan. Many common user actions will result in synchronous writes to the application's Heroku Postgres database. The application does not have advanced compliance requirements. Which should an Architect recommend?
-4
 A)	Deploy the application to a Private Space in the Tokyo region.
 B)	Deploy the application to the Common Runtime in the U.S. region and use a CDN to accelerate content delivery.
 C)	Deploy the application to a Shield Private Space in the Tokyo region.
@@ -963,7 +844,6 @@ D)	Deploy the application to the Common Runtime in the Tokyo region.
 0
 ---------------------
 Universal Containers has a microservices architecture on Heroku. One microservice, named the Metrics Microservice, periodically fetches metrics from a fleet of IoT sensors. Then, the Metrics Microservice is required to send relevant metrics to each of the other microservices using REST. When a new microservice is added to the architecture, the Metrics Microservice must send metrics to that new microservice too. As a result, adding microservices to the architecture causes performance issues. How should an Architect recommend changing this architecture to improve its scalability?
-4
 A)	Use Apache Kafka on Heroku to publish metrics to a topic that the other microservices can consume.
 B)	Configure each microservices to directly fetch the sensor metrics that are relevant to it.
 C)	Use Private Space DNS Service Discovery to reduce the amount of time required for the Metrics Microservice to obtain each other microservice's IP address.
@@ -971,7 +851,6 @@ D)	Configure the other microservices to pull the Metrics Microservice for update
 0
 ---------------------
 Universal Containers collects sensor data from millions of sensors that are located around the World. Now, they want to process this data on Heroku. What are three advantages of using a microservices architecture with Apache Kafka on Heroku in this scenario? Choose 3 answers.
-4
 A)	Individual services can efficiently communicate with each other using REST APIs.
 B)	Individual services can be scaled easily for high-volume event processing.
 C)	Consumers and producers can be scaled independently.
@@ -979,10 +858,8 @@ D)	Kafka is highly available and fault-tolerant.
 1,2,3
 ---------------------
 A company currently uses, and will continue to use, the Mulesoft Anypoint Platform integration throughout their architecture. They want to use Heroku Connect to help them integrate Heroku apps with Salesforce apps. What is a benefit of introducing Heroku Connect in this environment?
-4
 A)	Heroku Connect provides Salesforce a bidirectional synchronization between Platform Events on Salesforce and Apache Kafka on Heroku
 B)	Heroku Connect provides Salesforce a declarative bidirectional synchronization with Postgres and data proxy capability via Heroku Connect External Objects.
 C)	Heroku Connect has a Microsoft connector for access to Heroku Postgres, Heroku Redis, and Apache Kafka on Heroku.
 D)	Heroku Connect provides Mulesoft an endpoint that is easily consumable by a back-end integration tool.
 1
-

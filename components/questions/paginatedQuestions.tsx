@@ -48,7 +48,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                 previousLabel="< previous"
             />
             <hr />
-            <Questions className={styles.questions} questions={currentQuestions}/>
+            <Questions title={data.title} className={styles.questions} questions={currentQuestions}/>
 
         </>
     );

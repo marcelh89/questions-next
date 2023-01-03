@@ -1,0 +1,356 @@
+Heroku Developer Certified Professional
+===
+A _____________ fetches dependencies to store alongside your code.
+dinosaur
+buildpack
+dyno
+1
+---------------------
+Heroku add-on providers can be found in the _________________________ .
+elements marketplace
+heroku repository
+local storage
+0
+---------------------
+Code can be promoted easily between various environments within a Heroku ___________ .
+Dyno
+Pipeline
+App
+Buildpack
+1
+---------------------
+Environmental variables should be set as ______________ on Heroku.
+Settings
+Secrets
+Config vars
+2
+---------------------
+Which of the following is true about a release?
+It occurs whenever a config var associated with an add-on changes
+It is still deployed if the release phase task fails
+It is a combination of config and the app build
+It uses the slug ID as the release ID
+2
+---------------------
+You scale your dynos vertically by ___________
+Adding more dynos
+Upgrading to larger dynos
+Adding more process types to your app
+Running multiple process types per dyno
+1
+---------------------
+You scale your dynos horizontally by ___________
+Adding more dynos
+Upgrading to larger dynos
+Adding more process types to your app
+Running multiple process types per dyno
+0
+---------------------
+Graceful shutdown of processes occurs when they receive a _____________
+SIGKILL signal
+SIGINT signal
+SIGQUIT signal
+SIGTERM signal
+3
+---------------------
+The different process types and the commands to start them at startup for your Heroku app are specified in ______________
+The Procfile
+The app.json file
+Your config vars
+The resources tab of your Heroku Dashboard
+0
+---------------------
+You are rewriting an app to support the 12-factor methodology and deploying it to Heroku. The app currently makes use of sticky sessions. What should you use instead of sticky sessions? (Select all applicable options)
+Heroku Postgres
+Heroku Redis
+Heroku Kafka
+Memcached
+The dyno’s file system
+1,3
+---------------------
+Private Space Logging centralizes all logs from within ________________
+All apps within the Common Runtime
+All apps within a Private Space
+All apps within a Shield Private Space
+All apps with a Private or Shield Private Space
+2
+---------------------
+How many log lines are retained by Logplex?
+Up to 150 lines
+Up to 1,500 lines
+Up to 15,000 lines
+Up to 150,000 lines
+1
+---------------------
+What allows you to run scheduled jobs via one-off dynos?
+Heroku Scheduler
+Heroku Timer
+Heroku Dyno Manager
+Heroku Slug Compiler
+0
+---------------------
+Heroku CI automatically runs tests for (check all that apply):
+Pipeline promotions
+Any merges to master
+Direct deploys of apps on the pipeline
+All GitHub pull requests are automatically tested
+1
+---------------------
+What CLI command shows you who the owner of a pipeline is?
+heroku pipelines:info
+heroku pipelines:transfer
+heroku pipelines:owner
+0
+---------------------
+What deployment stages occur after promoting from staging to production?
+Release and run
+Build, release, run
+Run
+Build and release
+0
+---------------------
+What is the Release Phase useful for? (check all that apply)
+Sending CSS, JS, and other assets from your app’s slug to a CDN or S3 bucket
+Priming or invalidating cache stores
+Running database schema migrations
+Seeding test databases
+0,1,2
+---------------------
+Which features require the use of GitHub? (check all that apply)
+Heroku Pipelines
+Heroku Review Apps
+Release Phase
+Heroku ChatOps
+Heroku CI
+1,3,4
+---------------------
+The app.json file has a scripts section that lets you specify a ______ command to run one-off tasks after the release phase.
+Predeploy
+pr-postdeploy
+Postdeploy
+pr-predeploy
+pr-postdestroy
+2
+---------------------
+With SSO enabled, users ____________ login with their username and password
+Can
+Can not
+1
+---------------------
+If SSO is enabled at both the account and the team level, the _________ level SSO is used
+Team
+User
+0
+---------------------
+Admins can check if 2FA or SSO is enabled on other users' accounts by looking at the _________ tab
+Admin
+Settings
+Preferences
+Access
+2
+---------------------
+What is the preferred method of enabling SSL on a custom domain for most apps?
+Automated Certificate Management
+Heroku SSL
+SSL Endpoint
+An SSL add-on from the Heroku Elements Marketplace
+0
+---------------------
+Which method of enabling SSL requires you to contact Heroku Support if you want to perform heavy load testing on your app?
+Automated Certificate Management
+Heroku SSL
+SSL Endpoint
+An SSL add-on from the Heroku Elements Marketplace
+2
+---------------------
+When should you use Heroku SSL?
+When you don't want to acquire your own certificate
+When you need to support EV certificates
+When you need to disable TLS 1.0
+When you need to support older browsers that do not support SNI
+1
+---------------------
+Which of the following always resides in or routes data through the US? Select all that apply.
+Dynos
+Databases
+Logplex
+Private Space Logging
+Postgres base backups and write-ahead logs
+PGbackup snapshots
+Dataclips
+Add-ons
+2,5,6
+---------------------
+Which of the following are regions available with Heroku? Select all that apply.
+Virginia
+Frankfurt
+Tokyo
+Beijing
+Sydney
+Dublin
+Oregon
+London
+0,1,2,4,5,6
+---------------------
+What is the limit for the number of trusted IP ranges a Private or Shield Space can have?
+One
+One, but it can be increased by contacting Heroku Support
+Twenty
+Twenty, but it can be increased by contacting Heroku Support
+3
+---------------------
+What is the limit of ... <TBD>
+One
+One, but it can be increased by contacting Heroku Support
+Twenty
+Twenty, but it can be increased by contacting Heroku Support
+0
+---------------------
+Which of the following allows you to connect to data services in your space? (Select all that apply)
+Trusted IPs
+VPN connections
+Private Space Peering
+None of the above
+3
+---------------------
+Your client wants to build a secure customer-facing app, which should be accessible by public internet, and an employee-facing app that should be accessible by VPN. Which of the following would you recommend?
+Deploy the customer-facing app in Common Runtime, and the employee-facing app in a Private Space with a VPN connection.
+Deploy each app in their own Private Space. Set up a VPN connection for the space containing the employee app and create that app as an internal app.
+Deploy both apps in the same space, add custom trusted IP ranges and a VPN connection to control access to the employee app.
+Deploy both apps in the same space, add a VPN connection and create the employee app with internal routing enabled to control access to the employee app.
+3
+---------------------
+Which of the following data plan tiers includes AES-256, block-level storage encryption at rest?  (Select all that apply)
+Hobby
+Standard
+Premium
+Private
+Shield
+1,2,3,4
+---------------------
+Which of the following data products are PCI-compliant?
+Private Postgres
+Private Redis
+Private Kafka
+Heroku Connect
+Shield Postgres
+Shield Redis
+Shield Kafka
+Shield Connect
+4
+---------------------
+What are the permission levels that can be configured for Heroku Postgres credentials? (Select all that apply)
+No permissions
+Read-only permissions
+Read-write permissions
+Superuser permissions
+0,1,2
+---------------------
+Which of the following is true about high availability? (Select all that apply)
+The standbys for Heroku Postgres and Redis are physically located in a different availability zone than the primary instance.
+You can send read-only traffic to a standby like a follower.
+It is possible for data to be committed on the primary instance but not yet on the standby.
+The HA status should always be available as long as you are on the correct plan.
+0,2
+---------------------
+Which of the following does not work with Heroku Shield Postgres databases? (Select all that apply)
+Dataclips
+PGBackups
+heroku  pg:diagnose
+Non-TLS connections
+0,1,2,3
+---------------------
+You can you use AWS PrivateLink to connect with which Heroku data services? (Select all that apply)
+Heroku Postgres
+Heroku Redis
+Heroku Kafka
+0,1,2
+---------------------
+You can you use mutual TLS to connect with which Heroku data services?
+Heroku Postgres
+Heroku Redis
+Heroku Kafka
+0
+---------------------
+You can you use Trusted IPs for data to connect with which Heroku data services? (Select all that apply)
+Heroku Postgres
+Heroku Redis
+Heroku Kafka
+0,1,2
+---------------------
+Which of the following are beta features?
+Heroku Connect
+AWS PrivateLink
+Mutual TLS
+Trusted IPs
+Trusted IPs for data
+4
+---------------------
+Private Space Logging is a feature you can enable:
+On a Shield Private Space
+On an app in a Shield Private Space
+On a Private Space
+On an app in a Private Space
+0
+---------------------
+What feature provides a chronological, JSON-formatted archive of certain events associated with an Enterprise Account?
+Platform Events
+Audit Trails
+Logplex
+Keystroke Logging
+1
+---------------------
+Premium, Private, or Shield Heroku Redis instances have built-in support for TLS connections  _______.
+Automatically
+After enabling the feature on Redis
+After contacting Heroku Support to enable it
+If Redis 6 is used
+3
+---------------------
+Failover of Heroku Postgres to a standby will not occur if the standby is more than _____ segments behind the primary database
+10
+15
+25
+20
+0
+---------------------
+What types of data services can live in a Shield Private Space?
+Private and Shield data services
+Private data services
+Shield data services
+Premium data services
+Premium, Private and Shield data services
+0
+---------------------
+With Private Space DNS Discovery, _______ process type can choose to listen on any available port, and other dynos in the space can connect to that port on the dyno host.
+Any
+A web
+A clock
+A worker
+0
+---------------------
+You run daily reports against your database. When this happens, your database is under high load. It experiences normal load outside of reporting periods. What is the best recommendation from the ones below?
+Create a fork and run reports against the forked database.
+Upgrade the database version.
+Create a follower and run reports against the follower database.
+Upgrade the database plan
+2
+---------------------
+Your Heroku Postgres database is rapidly approaching its size limit. Which of the following would you recommend?
+Upgrade the database plan.
+Create a fork and delete data from the original
+Contact Heroku Support to increase your size limit.
+Create a follower and split the data in half
+0
+---------------------
+You can decide the date range of when to sync from when you create a Heroku Postgres follower database.
+True
+False
+1
+---------------------
+You want to upgrade the plan on your Heroku Postgres database. How can you minimize the disruption to service?
+Upgrade the database plan, then upgrade the version.
+Upgrade the database version, then upgrade the database plan.
+Provision a fork with the plan you want to upgrade to, promote it to be the main database, delete the original database.
+Provision a follower with the plan you want to upgrade to, promote it to be the main database, delete the original database.
+3
