@@ -11,9 +11,11 @@ export default function QuestionsPage() {
     const router = useRouter()
     const { id } = router.query
 
-    const {data, error, isLoading} = useSWR(`/api/questions/${id}`, fetcher)
+    const {data, error, isLoading} = useSWR(id ? `/api/questions/${id}` : null, id ? fetcher : null)
 
-    if (error) return error
+    if (error) return (
+        <p>Error</p>
+    )
     if (!data || isLoading) return <div>Loading...</div>
 
     return (
