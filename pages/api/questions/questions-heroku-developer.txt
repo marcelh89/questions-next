@@ -199,7 +199,7 @@ Twenty
 Twenty, but it can be increased by contacting Heroku Support
 3
 ---------------------
-What is the limit of ... <TBD>
+What is the limit for the number of VPN connections a Private or Shield Space can have?
 One
 One, but it can be increased by contacting Heroku Support
 Twenty
