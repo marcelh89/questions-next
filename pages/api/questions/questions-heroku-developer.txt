@@ -94,7 +94,7 @@ Pipeline promotions
 Any merges to master
 Direct deploys of apps on the pipeline
 All GitHub pull requests are automatically tested
-1
+1,3
 ---------------------
 What CLI command shows you who the owner of a pipeline is?
 heroku pipelines:info
