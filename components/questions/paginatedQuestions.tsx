@@ -42,11 +42,13 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
         setItemOffset(newOffset);
     };
 
-    const element = useRef<any>(null);
+    const reset = () => {
+        const localStorageKey =  data.title.toLowerCase() + "correctness"
+        localStorage.removeItem(localStorageKey)
+        setQuestions(data.questions)
+    }
 
     useEffect(() => {
-
-        console.log("useEffect")
 
         const localStorageKey = data.title.toLowerCase() + "correctness"
         const storedAnswersFromLS = window.localStorage.getItem(localStorageKey)
@@ -66,7 +68,9 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
             }
         }
 
-    }, [hideSuccessful])
+    }, [hideSuccessful, reset])
+
+
 
     return (
         <>
@@ -74,7 +78,6 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
             <hr/>
             <div className={styles.menu}>
                 <ReactPaginate
-                    ref={element}
                     className={styles.pagination}
                     breakLabel="..."
                     nextLabel="next >"
@@ -90,6 +93,13 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
 
             </div>
             <hr/>
+            {!currentQuestions.length && (
+                <>
+                    <h1>You&apos;re done with the question pack {data.title}</h1>
+                    <button onClick={reset}>Reset Answers</button>
+                </>
+                )
+            }
             <Questions title={data.title} className={styles.questions} questions={currentQuestions}/>
 
         </>
