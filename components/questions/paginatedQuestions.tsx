@@ -49,21 +49,22 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
         console.log("useEffect")
 
         const localStorageKey = data.title.toLowerCase() + "correctness"
-        const answersString: string | null = localStorage.getItem(localStorageKey)
-        const answers: StoredAnswer[] = JSON.parse(answersString)
-        const correctAnsweredQuestionIds = answers?.length ? answers.filter((answer) => {
-            return answer.answers.filter((value) => {
-                return value === true;
-            }).length
-        }).map(question => question.id) : []
-        console.log("correctAnsweredQuestions", correctAnsweredQuestionIds)
+        const storedAnswersFromLS = window.localStorage.getItem(localStorageKey)
+        if(storedAnswersFromLS){
+            const answers: StoredAnswer[] = JSON.parse(storedAnswersFromLS)
+            const correctAnsweredQuestionIds = answers?.length ? answers.filter((answer) => {
+                return answer.answers.filter((value) => {
+                    return value === true;
+                }).length
+            }).map(question => question.id) : []
+            console.log("correctAnsweredQuestions", correctAnsweredQuestionIds)
 
-        if(hideSuccessful){
-            setQuestions(data.questions.filter(question => !correctAnsweredQuestionIds.includes(question.id)))
-        } else {
-            setQuestions(data.questions)
+            if(hideSuccessful){
+                setQuestions(data.questions.filter(question => !correctAnsweredQuestionIds.includes(question.id)))
+            } else {
+                setQuestions(data.questions)
+            }
         }
-
 
     }, [hideSuccessful])
 
