@@ -145,9 +145,9 @@ User
 Admins can check if 2FA or SSO is enabled on other users' accounts by looking at the _________ tab
 Admin
 Settings
-Preferences
+Preferences‚
 Access
-2
+3
 ---------------------
 What is the preferred method of enabling SSL on a custom domain for most apps?
 Automated Certificate Management
