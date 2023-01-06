@@ -71,11 +71,22 @@
 
 }
 
+.menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
 
-
+.menu input {
+    margin-left:60px;
+}
+.menu label {
+    margin-left:5px;
+}
 
 .solution {
     background-color: green;
+    color:white
 }
 
 .actions {
