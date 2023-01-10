@@ -55,9 +55,13 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
         if (storedAnswersFromLS) {
             const answers: StoredAnswer[] = JSON.parse(storedAnswersFromLS)
             const correctAnsweredQuestionIds = answers?.length ? answers.filter((answer) => {
-                return answer.answers.filter((value) => {
+                const correct = answer.answers.filter((value) => {
                     return value === true;
-                }).length !== 3
+                }).length
+                const wrong = answer.answers.filter((value) => {
+                    return value === false;
+                }).length
+                return correct && !wrong
             }).map(question => question.id) : []
 
             const wrongAnsweredQuestionIds = answers?.length ? answers.filter((answer) => {
