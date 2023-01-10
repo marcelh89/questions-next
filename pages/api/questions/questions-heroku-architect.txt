@@ -132,14 +132,14 @@ A. Use Heroku Shield Connect to sync claim data from Salesforce to a Heroku Post
 B. Use only Heroku Shield Postgres databases to store claim data outside of Salesforce Health Cloud.
 C. Ensure that the back-end application’s code encrypts all claim data before writing it to a Heroku Postgres database.
 D. Ensure that the mobile app can only run when on the hospital’s intranet, which is connected to the back end’s Shield Private Space via VPN.
-0,2
+0,1
 ---------------------
 A client has a web application that persists data to a local JSON file. They are migrating the application to Heroku. In order for the application to conform to the Twelve-Factor methodology, what changes should an Architect recommend?
 A. The application should persist the data to a database add-on.
 B. The application should persist the data to a local SQLite database.
 C. The application should use at least 2 dynos to ensure that the JSON file is highly available.
 D. The application should be stateless and therefore not persist data at all.
-0,1
+0
 ---------------------
 Which is a characteristic of an add-on that is "available" for applications in Private Spaces but not "installable" in a Private Space?
 A. The add-on always runs in the same Private Space as the provisioning application.
