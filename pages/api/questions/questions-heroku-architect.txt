@@ -100,14 +100,7 @@ D. Keystroke logging is not available on Heroku
 2
 ---------------------
 Which two Heroku features require Heroku Enterprise Teams? (Choose two.)
-A. Fire-grained app access controls
-B. Single Sign-on
-C. Paid add-on plans
-D. Heroku Pipelines
-0,1
----------------------
-Which two Heroku features require Heroku Enterprise Teams? (Choose two.)
-A. Fire-grained app access controls
+A. Fine-grained app access controls
 B. Single Sign-on
 C. Paid add-on plans
 D. Heroku Pipelines
@@ -506,7 +499,7 @@ C)	The Merged Writes algorithm does not support using Salesforce SOAP API.
 D)	The Merged Writes algorithm is more likely to approach Salesforce API rate limits.
 0,1
 ---------------------
-A client is building a collection of Heroku applications that will be audited regularly. To comply with the audit, it must be guaranteed that the applications all forward thei logs to the same, single destination. Which solution meets this requirements?
+A client is building a collection of Heroku applications that will be audited regularly. To comply with the audit, it must be guaranteed that the applications all forward their logs to the same, single destination. Which solution meets this requirements?
 A)	Deploy all of the applications to the Common Runtime, and attach the same instance of a logging add-on to all of them.
 B)	Deploy all the applications to the Common runtime, and add the same log drain URL to all of them.
 C)	Deploy all the applications to the same Shield Private Space with Private Space Logging enabled.
