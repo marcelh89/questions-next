@@ -71,16 +71,25 @@
 
 }
 
-.menu {
+.menu .submenu {
     display: flex;
     flex-direction: row;
     align-items: center;
+    justify-content: center;
 }
 
 .menu input {
     margin-left:60px;
 }
 .menu label {
+    margin-left:5px;
+}
+
+.submenu input  {
+    margin-left:30px;
+}
+
+.submenu label  {
     margin-left:5px;
 }
 

@@ -83,6 +83,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
 
     return (
         <>
+
             <h1>{data.title}</h1>
             <hr/>
             <div className={styles.menu}>
@@ -96,6 +97,12 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                     previousLabel="< previous"
                 />
 
+            </div>
+
+            <hr/>
+
+            <div className={styles.submenu}>
+
                 <input id="hide1" type={"checkbox"} onChange={(event) => setHideSuccessful(event.target.checked)}
                        value={hideSuccessful.toString()} disabled={answeredWrong}/>
                 <label htmlFor="hide1">Hide successful</label>
@@ -105,6 +112,8 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                 <label htmlFor="hide2">Answered wrong</label>
 
             </div>
+
+
             <hr/>
             {!currentQuestions.length && (
                 <>

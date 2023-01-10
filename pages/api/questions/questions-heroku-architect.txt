@@ -759,7 +759,6 @@ D)	Restrict the Private Space's trusted IP range to Universal Containers' VPN
 1,2
 ---------------------
 Which three actions can a user perform on an app in a Heroku Enterprise Team, if that user has been granted only the "deploy" permission for that app? Choose 3 answers.
-4
 A)	Roll back a release.
 B)	Transfer the app to another Enterprise Team.
 C)	Provision an add-on with a free plan.
