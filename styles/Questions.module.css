@@ -93,6 +93,10 @@
     margin-left:5px;
 }
 
+.submenu select {
+    margin-left: 20px;
+}
+
 .solution {
     background-color: green;
     color:white

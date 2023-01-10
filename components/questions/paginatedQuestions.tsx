@@ -18,8 +18,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                                                                                               data
                                                                                           }) => {
 
-    const [hideSuccessful, setHideSuccessful] = useState(false);
-    const [answeredWrong, setAnsweredWrong] = useState(false);
+    const [filter, setFilter] = useState('');
     const [questions, setQuestions] = useState(data.questions)
 
     // Here we use item offsets; we could also use page offsets
@@ -54,6 +53,9 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
         const storedAnswersFromLS = window.localStorage.getItem(localStorageKey)
         if (storedAnswersFromLS) {
             const answers: StoredAnswer[] = JSON.parse(storedAnswersFromLS)
+
+            const answeredQuestionIds = answers?.length ? answers.map(question => question.id) : []
+
             const correctAnsweredQuestionIds = answers?.length ? answers.filter((answer) => {
                 const correct = answer.answers.filter((value) => {
                     return value === true;
@@ -70,19 +72,32 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                 }).length
             }).map(question => question.id) : []
 
-            let filtered = data.questions;
+            let filtered;
 
-            if (hideSuccessful) {
-                filtered = data.questions.filter(question => !correctAnsweredQuestionIds.includes(question.id))
+            switch (filter) {
+                case 'hide_successful':
+                    filtered = data.questions.filter(question => !correctAnsweredQuestionIds.includes(question.id))
+                    break;
+                case 'show_successful':
+                    filtered = data.questions.filter(question => correctAnsweredQuestionIds.includes(question.id))
+                    break;
+                case 'answered_wrong':
+                    filtered = data.questions.filter(question => wrongAnsweredQuestionIds.includes(question.id))
+                    break;
+                case 'answered':
+                    filtered = data.questions.filter(question => answeredQuestionIds.includes(question.id))
+                    break;
+                case 'unanswered':
+                    filtered = data.questions.filter(question => !answeredQuestionIds.includes(question.id))
+                    break;
+                default:
+                    filtered = data.questions
             }
-
-            if (answeredWrong)
-                filtered = data.questions.filter(question => wrongAnsweredQuestionIds.includes(question.id))
 
             setQuestions(filtered)
         }
 
-    }, [hideSuccessful, answeredWrong, reset])
+    }, [filter, reset])
 
 
     return (
@@ -107,16 +122,18 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
 
             <div className={styles.submenu}>
 
-                <input id="hide1" type={"checkbox"} onChange={(event) => setHideSuccessful(event.target.checked)}
-                       value={hideSuccessful.toString()} disabled={answeredWrong}/>
-                <label htmlFor="hide1">Hide successful</label>
+                <label htmlFor="filter">Filter by:</label>
 
-                <input id="hide2" type={"checkbox"} onChange={(event) => setAnsweredWrong(event.target.checked)}
-                       value={answeredWrong.toString()} disabled={hideSuccessful}/>
-                <label htmlFor="hide2">Answered wrong</label>
+                <select name="filter" id="filter" onChange={(event) => setFilter(event.target.value)}>
+                    <option value="">None</option>
+                    <option value="hide_successful">Hide Successful</option>
+                    <option value="show_successful">Show Successful</option>
+                    <option value="answered_wrong">Answered wrong</option>
+                    <option value="unanswered">Unanswered</option>
+                    <option value="answered">Answered</option>
+                </select>
 
             </div>
-
 
             <hr/>
             {!currentQuestions.length && (
