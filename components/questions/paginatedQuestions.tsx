@@ -19,7 +19,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                                                                                           }) => {
 
     const [hideSuccessful, setHideSuccessful] = useState(false);
-    console.log("hideSuccessful", hideSuccessful)
+    const [answeredWrong, setAnsweredWrong] = useState(false);
     const [questions, setQuestions] = useState(data.questions)
 
     // Here we use item offsets; we could also use page offsets
@@ -43,7 +43,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
     };
 
     const reset = () => {
-        const localStorageKey =  data.title.toLowerCase() + "correctness"
+        const localStorageKey = data.title.toLowerCase() + "correctness"
         localStorage.removeItem(localStorageKey)
         setQuestions(data.questions)
     }
@@ -52,24 +52,33 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
 
         const localStorageKey = data.title.toLowerCase() + "correctness"
         const storedAnswersFromLS = window.localStorage.getItem(localStorageKey)
-        if(storedAnswersFromLS){
+        if (storedAnswersFromLS) {
             const answers: StoredAnswer[] = JSON.parse(storedAnswersFromLS)
             const correctAnsweredQuestionIds = answers?.length ? answers.filter((answer) => {
                 return answer.answers.filter((value) => {
                     return value === true;
+                }).length !== 3
+            }).map(question => question.id) : []
+
+            const wrongAnsweredQuestionIds = answers?.length ? answers.filter((answer) => {
+                return answer.answers.filter((value) => {
+                    return value === false;
                 }).length
             }).map(question => question.id) : []
-            console.log("correctAnsweredQuestions", correctAnsweredQuestionIds)
 
-            if(hideSuccessful){
-                setQuestions(data.questions.filter(question => !correctAnsweredQuestionIds.includes(question.id)))
-            } else {
-                setQuestions(data.questions)
+            let filtered = data.questions;
+
+            if (hideSuccessful) {
+                filtered = data.questions.filter(question => !correctAnsweredQuestionIds.includes(question.id))
             }
+
+            if (answeredWrong)
+                filtered = data.questions.filter(question => wrongAnsweredQuestionIds.includes(question.id))
+
+            setQuestions(filtered)
         }
 
-    }, [hideSuccessful, reset])
-
+    }, [hideSuccessful, answeredWrong, reset])
 
 
     return (
@@ -87,9 +96,13 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                     previousLabel="< previous"
                 />
 
-                <input id="hide" type={"checkbox"} onChange={(event) => setHideSuccessful(event.target.checked)}
-                       value={hideSuccessful.toString()}/>
-                <label htmlFor="hide"> Hide successful</label>
+                <input id="hide1" type={"checkbox"} onChange={(event) => setHideSuccessful(event.target.checked)}
+                       value={hideSuccessful.toString()} disabled={answeredWrong}/>
+                <label htmlFor="hide1">Hide successful</label>
+
+                <input id="hide2" type={"checkbox"} onChange={(event) => setAnsweredWrong(event.target.checked)}
+                       value={answeredWrong.toString()} disabled={hideSuccessful}/>
+                <label htmlFor="hide2">Answered wrong</label>
 
             </div>
             <hr/>
@@ -98,7 +111,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                     <h1>You&apos;re done with the question pack {data.title}</h1>
                     <button onClick={reset}>Reset Answers</button>
                 </>
-                )
+            )
             }
             <Questions title={data.title} className={styles.questions} questions={currentQuestions}/>
 
