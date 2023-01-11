@@ -793,7 +793,7 @@ C)	Heroku and Apache Kafka on Heroku
 D)	Heroku Private Spaces and Heroku Connect
 0
 ---------------------
-A client has a data ina SAP data store. The client uses Heroku External Objects to expose Heroku Postgres tables in their Salesforce org. They want to perform custom transformations on the SAP data and then expose the transformed data in their Salesforce org. Which solution should an Architect recommend?
+A client has a data in a SAP data store. The client uses Heroku External Objects to expose Heroku Postgres tables in their Salesforce org. They want to perform custom transformations on the SAP data and then expose the transformed data in their Salesforce org. Which solution should an Architect recommend?
 A)	Use Salesforce Connect to perform any necessary transformations on the SAP data and sync the transformed data to the Salesforce org.
 B)	Use an ETL tool to sync the SAP data to Heroku and then perform any necessary transformations. Ensure the transformes data is in a table that is exposed in the Salesforce org.
 C)	Perform in-place transformations on the data in SAP and then use Heroku Connect to sync the SAP data to Heroku Postgres. Ensure the transformed data is in a table that is exposed in the Salesforce org.
