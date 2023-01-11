@@ -363,7 +363,7 @@ A. Attach a single storage add-on, such as Heroku Postgres, to both applications
 B. Create Foreign Data Wrappers to expose the tables from one database to another.
 C. Provision Heroku Connect to sync the data into a custom object in Salesforce.
 D. Provision Apache Kafka on Heroku to easily stream the data between the two apps.
-0,1
+0
 ---------------------
 A client has data in a production Heroku Postgres database, and needs to quickly get access to a subset of that data for reporting needs. Which two features does Heroku Dataclips provide to enable this? (Choose two.)
 A. JSON export of query results, with CORS support
