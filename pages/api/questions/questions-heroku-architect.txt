@@ -132,7 +132,7 @@ A. Use Heroku Shield Connect to sync claim data from Salesforce to a Heroku Post
 B. Use only Heroku Shield Postgres databases to store claim data outside of Salesforce Health Cloud.
 C. Ensure that the back-end application’s code encrypts all claim data before writing it to a Heroku Postgres database.
 D. Ensure that the mobile app can only run when on the hospital’s intranet, which is connected to the back end’s Shield Private Space via VPN.
-0,1
+0,2
 ---------------------
 A client has a web application that persists data to a local JSON file. They are migrating the application to Heroku. In order for the application to conform to the Twelve-Factor methodology, what changes should an Architect recommend?
 A. The application should persist the data to a database add-on.
@@ -492,7 +492,7 @@ C)	Publish and subscribe to Salesforce platform events
 D)	Use Heroku Connect to synchronize all systems with Heroku Postgres
 1,2
 ---------------------
-Universal Containers has a Heroku app that uses Heroku Connect to sync data with their Salesforce org. The app makes frequemt updates to the same records over short period of time, and sync speeds have begun to worsen. An Architect recommends using Heroku Connect's Merged Writes algorithm to improve sync speeds. What are 2 implications of using the Merged Writes algorithm in this scenario?
+Universal Containers has a Heroku app that uses Heroku Connect to sync data with their Salesforce org. The app makes frequent updates to the same records over short period of time, and sync speeds have begun to worsen. An Architect recommends using Heroku Connect's Merged Writes algorithm to improve sync speeds. What are 2 implications of using the Merged Writes algorithm in this scenario?
 A)	The Merged Writes algorithm does not support using the Salesforce Bulk API.
 B)	Relationships such as circular dependencies are known to cause issues.
 C)	The Merged Writes algorithm does not support using Salesforce SOAP API.
