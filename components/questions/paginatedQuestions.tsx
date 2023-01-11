@@ -45,6 +45,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
         const localStorageKey = data.title.toLowerCase() + "correctness"
         localStorage.removeItem(localStorageKey)
         setQuestions(data.questions)
+        setFilter("")
     }
 
     useEffect(() => {
@@ -97,7 +98,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
             setQuestions(filtered)
         }
 
-    }, [filter, reset])
+    }, [filter])
 
 
     return (
