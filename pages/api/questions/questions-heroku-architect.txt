@@ -427,7 +427,7 @@ A)	Heroku Private Spaces and Private Space Peering
 B)	Heroku Connect and Heroku Postgres
 C)	Heroku Dataclips and the Heroku Platform API
 D)	Heroku Redis and Heroku Teams
-0
+1
 ---------------------
 A client wants to deconstruct a monolithic application into a set of microservices. The microservices require secure, direct peer-to-peer communications. Which Heroku Enterprise features should an Architect recommend?
 A) Heroku Shield Private Spaces and Heroku Shield Connect.
