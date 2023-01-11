@@ -1,4 +1,4 @@
-import {createRef, HTMLAttributes, useEffect, useRef, useState} from "react";
+import {createRef, HTMLAttributes, ReactElement, Ref, useEffect, useRef, useState} from "react";
 
 import type {FC} from "react"
 import Questions from "./questions";
@@ -17,6 +17,8 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
                                                                                               itemsPerPage,
                                                                                               data
                                                                                           }) => {
+
+    const navRef: Ref<any> = useRef(0)
 
     const [filter, setFilter] = useState('');
     const [questions, setQuestions] = useState(data.questions)
@@ -96,6 +98,10 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
             }
 
             setQuestions(filtered)
+
+            // dirty fix to reset index of ReactPaginate
+            navRef.current.setState({selected: 0})
+            handlePageClick({selected: 0})
         }
 
     }, [filter])
@@ -108,6 +114,7 @@ const PaginatedQuestions: FC<PaginatedQuestionsProps & HTMLAttributes<HTMLDivEle
             <hr/>
             <div className={styles.menu}>
                 <ReactPaginate
+                    ref={navRef}
                     className={styles.pagination}
                     breakLabel="..."
                     nextLabel="next >"
