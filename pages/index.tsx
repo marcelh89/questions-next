@@ -4,16 +4,17 @@ import styles from '../styles/Home.module.css'
 export default function Home() {
     return (
         <main className={styles.main}>
-            <a href={"/questions/heroku-architect"}><img
-                src="/images/architect.png"
+            <a  href={"/questions/heroku-architect"}><img
+                src="/images/heroku_architect.png"
                 width="128" height="128"/></a>
 
             <a href={"/questions/heroku-developer"}><img
-                src="/images/developer.png"
+                src="/images/accredited-heroku-developer.png"
                 width="128" height="128"/></a>
 
-            <a href={"/questions/heroku-developer-exam"}><img
-                src="/images/exam.png"
+            <a className="flex" href={"/questions/heroku-developer-exam"}><img
+                src="/images/accredited-heroku-developer-exam.png"
+                src="/images/accredited-heroku-developer-exam.png"
                 width="128" height="128"/></a>
 
             <img
