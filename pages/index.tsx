@@ -14,7 +14,6 @@ export default function Home() {
 
             <a className="flex" href={"/questions/heroku-developer-exam"}><img
                 src="/images/accredited-heroku-developer-exam.png"
-                src="/images/accredited-heroku-developer-exam.png"
                 width="128" height="128"/></a>
 
             <img
