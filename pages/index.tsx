@@ -16,6 +16,10 @@ export default function Home() {
                 src="/images/accredited-heroku-developer-exam.png"
                 width="128" height="128"/></a>
 
+            <a className="flex" href={"/questions/sfmobile-acc-prof"}><img
+                src="/images/accredited-mobile.png"
+                width="128" height="128"/></a>
+
             <img
                 className={styles.blurred}
                 src="/images/other.png"

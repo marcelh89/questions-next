@@ -1,0 +1,208 @@
+Heroku Developer Certified Professional
+===
+What are Launch pads?
+Launchpads are customizable Lightning web components that create shortcuts to important places for users.
+Launchpads are industry specific boilerplate frameworks used for building applications rapidly.
+Launchpads are peer-to-peer integration points across various devices and services.
+Launchpads links to coaching sessions for newly launched apps.
+0
+---------------------
+How would one go about creating a Launchpad?
+By selecting it from the list of standard Lightning web components and dropping it into the desired spot on a Lightning page.
+From the gear menu at the top of the screen, click Setup and select Launchpad Creator Wizard.
+By installing it through the AppExchange provided by Salesforce.
+By extending it from the primary Launchpad standard Lightning web component.
+0
+---------------------
+What are some elements you can customize in the Salesforce Mobile App?
+Brand Color
+Loading Page Color
+Input Fields
+Landing Page Logo
+Font
+0,1,3
+---------------------
+What are the recommended dimensions for the loading page logo?
+260 pixels by 360 pixels
+460 pixels by 560 pixels
+490 pixels by 580 pixels
+410 pixels by 520 pixels
+1
+---------------------
+What are the ways users can refresh their cache?
+If the last cache refresh was an hour ago, a user can simply move the Salesforce Mobile App in the background state to refresh the cache
+By tapping on the Refresh Cache button found on the mobile only navigation menu
+By navigating to the profile menu, then selecting Settings | Offline Cache | Start Caching
+By making an API call to https://na.salesforce.com/services/data with a body indicating what records or objects to clear
+0,2
+---------------------
+If a user chooses not to customize their cache, what caching strategy does Salesforce use by default?
+Salesforce populates the user’s cache with up to 25 frequently accessed records for their three most frequently accessed objects
+Salesforce populates the user’s cache with up to 30 frequently accessed records for their five most frequently accessed objects
+Salesforce populates the user’s cache with up to 30 recently accessed records for their five most recently accessed objects
+Salesforce continuously populates the user’s cache until the allotted data volume for Salesforce Mobile App is at capacity and then evicts data based on FIFO
+2
+---------------------
+Warum sollten Sie eine Einführungsstrategie für die mobile Salesforce-Anwendung entwickeln?
+Um eine Geschäftsanforderung zu erfüllen
+Um die Akzeptanz zu verbessern und Benutzern mehr Nutzen zu bieten
+Um ihren Projektbudgetrahmen nicht zu überschreiten
+Um ihre Freunde zu beeindrucken
+1
+---------------------
+Welches der folgenden Elemente gehört zu einer umfassenden Einführungsstrategie für die mobile Lösung?
+Bilden eines Teams von Entwicklern für Mobiletechnologien
+Beauftragen eines Beraters für Mobiletechnologien
+Definieren der Anforderungen an die mobile Lösung und Anwendungsfälle
+Beschaffen von Mobilegeräten für alle Mitarbeiter
+2
+---------------------
+Welcher der folgenden Anwendungsfälle ist ein gutes Beispiel eines Mikromoments?
+Stellen einer Frage in Chatter
+Durchlaufen eines Assistenten mit 12 Schritten
+Aktualisieren einer Opportunity
+A und B
+A und C
+4
+---------------------
+Was ist die wirksamste Methode zum Ermitteln der Anforderungen Ihrer mobilen Benutzer?
+Befragungen
+Mit auf Tour gehen
+Interviews
+Schwerpunktgruppen
+Chatter
+1
+---------------------
+Ein stichhaltiger mobiler Anwendungsfall hat die folgenden Merkmale:
+Ist auf Mikromomente ausgelegt
+Die Wahrscheinlichkeit der kulturellen Akzeptanz ist hoch
+Die geschäftliche Auswirkung ist relativ schwach
+A und B
+Alle oben genannten Punkte
+3
+---------------------
+Was sollten Sie tun, um sich mit der Salesforce-Anwendung vertraut zu machen?
+Die Auskunftsbibliothekarin in Ihrer öffentlichen Bücherei befragen
+Arbeiten Sie das Modul Anpassung der mobilen Salesforce-Anwendung durch.
+Ein Datenverschlüsselungsexperte für Mobilgeräte werden
+Lernen wie eine iOS Anwendung erstellt wird
+1
+---------------------
+Wann ist der beste Zeitpunkt, einen leitenden Sponsor und Beteiligte einzubeziehen?
+Am Anfang des Projekts und in seinem gesamten Verlauf
+Wenn sie für die Produktivsetzung bereit ist
+Nach der Einführung
+Nie, denn die meisten Projekte brauchen nich die Zustimmung der Führungsebene
+0
+---------------------
+Was sind drei bewährte Methoden für eine Demo?
+Sicherstellen, dass Ihre Organisation keine Daten enthält, alles vorher testen und auf praktisches Training verzichten
+In der Praxis üben, Ihren Anwendungsfall mit realen Erfolgsberichten veranschaulichen und mit statischen Screenshots anstatt mit einer Live-Vorführung arbeiten
+In der Praxis üben, Ihren Anwendungsfall mit realen Erfolgsberichten veranschaulichen und sicherstellen, dass Ihre Organisation Beispieldaten enthält
+Screenshots nutzen, Präsentationsfolien erstellen und die Präsentation persönlich durchführen
+2
+---------------------
+Welcher Ansatz bietet sich für eine Präsentation für Führungskräfte an?
+Beginnen Sie mit einer langen Eröffnung mit vielen Statistiken und nebensächlichen Details.
+Heben Sie den geschäftlichen Nutzen Ihrer Anwendungsfälle hervor.
+Lassen Sie sich von einem Vorgesetzten begleiten, der Ihre Angaben zu den Vorteilen der Salesforce-Anwendung bestätigt.
+A und B
+B und C
+4
+---------------------
+Was ist die für eine optimale Nutzung bevorzugte Anzahl von Feldern, die Sie einer Seite hinzufügen sollten, auf die auf einem Mobilgerät zugegriffen wird?
+Höchstens 5 Felder
+Höchstens 10 Felder
+Höchstens 15 Felder
+Es gibt keinen empfohlenen Grenzwert
+0
+---------------------
+Wie testen Sie Ihre mobilen Anpassungen ordnungsgemäß?
+Auf ihrem eigenen Mobilgerät
+Auf allen Geräten und Plattformen auf denen sie bereitgestellt werden sollen
+Mithilfe der von Apple oder Google bereitgestellten Geräteemulatoren
+Tests sind eigentlich nicht erforderlich
+1
+---------------------
+Was machen Sie mit einer Visualforce-Seite, die sich in der Salesforce-Anwendung nicht wie erwartet verhält?
+Nichts. Visualforce Seiten funktionieren in der Salesforce Anwendung automatisch perfekt
+Die Seite löschen
+Den Code überarbeiten oder eine mobilgeräte-spezifische Version der Seite erstellen
+Visualforce Seiten können nicht in der Salesforce Anwendung verwendet werden
+2
+---------------------
+Ein Pilottest der Anwendung vor der Produktivsetzung bietet eine Möglichkeit zum:
+Überprüfen ihrer mobilen Anwendungsfälle
+Verzögern der Einführung so lange wie möglich
+Schulen der priviligierten Benutzer
+A und B
+A und C
+4
+---------------------
+Was ist ein guter Zeitpunkt für die Einführung?
+Während der Weihnachtszeit
+Am Ende des Quartals
+Wenn bereits eine große Unternehmensveranstaltung wie Ihr Vertriebs-Kickoff-Meeting geplant ist
+Wenn Beteiligte im Urlaub sind
+2
+---------------------
+Was sind gängige Kennzahlen zum Messen des Erfolgs der Einführung einer mobilen Lösung?
+Mitarbeiterzufriedenheit
+Es gibt keine guten Kennzahlen zum Messen des Erfolgs einer Einführung
+Daten zur Akzeptanz wie Anmeldungen und Nutzung
+A und B
+A und C
+4
+---------------------
+Welche sicherheitsbezogenen Schritte müssen vor der Einführung der Salesforce-Anwendung erfolgen?
+Festlegen von Regeln und Richtlinien für Mitarbeiter, die Geräte in ihrem Besitz für den Zugriff auf Salesforce-Daten nutzen
+Testen der Salesforce-Anwendung mit einer Single Sign-On-Lösung, sofern vorhanden
+Erstellen eines Verschlüsselungssystems für die mobile Anwendung
+A und B
+B und C
+3
+---------------------
+Potenzielle Ideen für das Bewerben der Einführung Ihrer mobilen Lösung sind:
+Sie müssen eine interne Einführung nicht bewerben
+Wöchentliche Email-Drip Kampagne
+Einführungsveranstaltung
+A und B
+B und C
+4
+---------------------
+Warum ist das Erstellen eines Schulungsplans wichtig?
+Einige Benutzer verwenden neue Technologie nur widerwillig.
+Benutzer müssen sich bei der Navigation durch die Salesforce-Anwendung sicher fühlen.
+Die Projektbeteiligten verlangen es
+A und B
+B und C
+3
+---------------------
+Welches der folgenden Formate ist im Allgemeinen das wirkungsvollste für die Schulung Ihrer Benutzer für die mobile Lösung?
+Benutzerhandbuch
+Powerpoint Präsentation
+Kurzvideo
+Blatt mit Tipps
+2
+---------------------
+Wie können Sie Feedback von Benutzern sammeln?
+Befragen sie ihre Vorgesetzten
+Versenden Sie Befragungen oder ermuntern Sie Benutzer, Rückmeldungen in Chatter zu geben.
+Erstellen Sie Objekt des Typ "Feedback zur mobilen Anwendung", auf das in der Salesforce-Anwendung zugegriffen werden kann.
+A und B
+B und C
+4
+---------------------
+Was dürfen Sie beim Vorbereiten Ihrer Erfolgsmessungen nicht vergessen?
+Ihr Lineal
+Die Kennzahlen alleine auszuwerten
+Vor der Einführung der Salesforce Anwendung Grundwerte zu definieren
+Dass das Verwenden bestimmter Kennzahlen nicht empfohlen wird
+2
+---------------------
+Wie halten Sie den Schwung durch die Salesforce-Anwendung nach der Ersteinführung aufrecht?
+Alles entwickeln, was sich Ihre Benutzer wünschen.
+Ihren Rückstand bei mobilen Weiterentwicklungen und Anwendungsfällen basierend auf Feedback von Benutzern, Führungskräften und Beteiligten fortlaufend prüfen und mit Prioritäten versehen.
+Sie müssen sich keine Gedanken um den Schwung machen. Nach der Ersteinführung ist Ihr Auftrag erledigt.
+Lassen Sie Ihren leitenden Sponsor bestimmen, welche mobilen Funktionen und Anwendungsfälle Priorität haben.
+1
