@@ -1,4 +1,4 @@
-Heroku Developer Certified Professional
+Salesforce Mobile Accredited Professional
 ===
 What are Launch pads?
 Launchpads are customizable Lightning web components that create shortcuts to important places for users.
@@ -205,4 +205,120 @@ Alles entwickeln, was sich Ihre Benutzer wünschen.
 Ihren Rückstand bei mobilen Weiterentwicklungen und Anwendungsfällen basierend auf Feedback von Benutzern, Führungskräften und Beteiligten fortlaufend prüfen und mit Prioritäten versehen.
 Sie müssen sich keine Gedanken um den Schwung machen. Nach der Ersteinführung ist Ihr Auftrag erledigt.
 Lassen Sie Ihren leitenden Sponsor bestimmen, welche mobilen Funktionen und Anwendungsfälle Priorität haben.
+1
+---------------------
+What is Mobile Publisher?
+A personalized Salesforce management portal
+A service that allows you to create a custom domain for your Salesforce organization- Ein Protokoll zum Authentifizieren mobiler Anwendungen
+A protocol for authenticating mobile applications
+A tool that allows administrators to publish employee and customer applications directly to the Apple App Store and Google Play Store.
+3
+---------------------
+What is the benefit of using Mobile Publisher to create a custom branded application for your employees?
+It can increase Salesforce adoption
+It increases the mobile security of your organization
+It assumes no expertise in mobile development
+A and B
+A and C
+4
+---------------------
+If you want to create a custom-branded application, what's the first step you need to take?
+Build you own branded application
+Optimize your application and test your customizations
+Hire a designer
+Read the App Store and Google Play Store policies
+0
+---------------------
+What elements can you brand in a Mobile Publisher application?
+Application Icon
+Home screen
+Record Detail Pages
+A and B
+A and C
+3
+---------------------
+Which developer's account does the Salesforce-managed distribution use to publish apps?
+The account of your organization's developer
+The Salesforce developer's account
+The developer's account from Apple and Google
+A and B
+1
+---------------------
+What's included with your Mobile Publisher project?
+An Android application
+An iOS application
+A Windows application
+A Windows application and an iOS application
+An Android application and an iOS application
+4
+---------------------
+Why do you need to install a managed package for your branded application?
+Google and Apple require it
+The application is alone without the package
+The package includes a design template for your application
+Your application cannot function properly without the managed package
+3
+---------------------
+Who will receive the notification email when the beta version of your Android application is available?
+All Google public beta testers
+Everyone in your company
+You and the person you nominated to be your organization's internal beta tester
+Your IT team
+2
+---------------------
+What can your beta tester test after installing the beta version of the application?
+The security of the mobile operating system
+The appearance of the application
+How the application works
+The reaction time in different tasks
+1
+---------------------
+What happens when they approve a custom-branded iOS app in Salesforce?
+Salesforce submits the application to the App Store for final review.
+The application will be immediately released in the App Store.
+Salesforce updates the managed package.
+The application is archived
+0
+---------------------
+When does your branded application need maintenance?
+When you create new custom objects in Salesforce
+When Apple makes a change to its application submission form
+If you want to update the logo on the application home screen
+A and B
+B and C
+4
+---------------------
+How do you make changes to an application published on the Google Play Store or the Apple App Store?
+You delete the application in Salesforce and add a new mySalesforce project.
+You create a new version of the mySalesforce app in Salesforce Setup.
+They contact Apple or Google with their desired changes.
+You contact your salesforce.com sales representative.
+1
+---------------------
+What distribution type is available when using Mobile Publisher?
+Salesforce Managed Distribution
+Salesforce SDK Cloud Distribution
+Lightning Self Publish Distribution
+Customer Delegated Distribution
+3
+---------------------
+What are some of the reasons why Salesforce might need to update your app? (Choose two.)
+Salesforce releases a new version of the Salesforce mobile app or a new version of the Mobile Publisher app for Experience Cloud
+When a certain threshold of errors occur on a released app, Salesforce will rollback your app to a previous stable version
+Apple or Google makes changes to their app submission form. If this happens, Salesforce updates the mySalesforce form to reflect that change and then rolls out a release
+Certain administrative changed like modifying permission sets will trigger Salesforce to update your app
+0,2
+---------------------
+What does the Publisher Playground app allow you to do?
+It allows you to view sample applications other customers have made for testing purposes
+It allows you to view sample applications other customers have made for testing purposes
+Download and place various Salesforce Lightning Components in your Experience Cloud sites.
+The Publisher Playground app lets you quickly preview and evaluate the in-app experience of your Experience Cloud sites
+3
+---------------------
+What dependency must you fulfill in order to receive a beta version of your app?
+You must have a deployed app in the app/play store.
+You must download and install a managed package.
+Salesforce must audit your app.
+You must have both iOS and Android versions of the app.
 1

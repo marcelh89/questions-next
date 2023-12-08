@@ -1,4 +1,4 @@
-Heroku Developer Certified Professional Exam
+Heroku Developer Accredited Professional Exam
 ===
 A developer would like to change the plan of the Postgres database which technology would provide an easy path for doing so?
 Heroku Redis

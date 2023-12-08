@@ -1,4 +1,4 @@
-Heroku Developer Certified Professional
+Heroku Developer Accredited Professional
 ===
 A _____________ fetches dependencies to store alongside your code.
 dinosaur
